@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Análisis Interactivo: Retórica de Aristóteles [1355b]</title>
+    <title>Análisis Interactivo: Retórica de Aristóteles [1355b-1356a]</title>
     
     <style type="text/css">
         /* --- Tailwind CSS Pre-compilado (Preflight & Utilitarios Usados) --- */
@@ -99,67 +99,16 @@
     <script>
     document.addEventListener('DOMContentLoaded', () => {
 
-        const titulus_graecus = "Ἀριστοτέλους Ρητορική [1355b]";
+        const titulus_graecus = "Ἀριστοτέλους Ρητορική [1355b-1356a]";
         const titulus_latinus = {
-            en: "Aristotle's Rhetoric",
-            es: "Retórica de Aristóteles",
-            zh: "亞里斯多德《修辭學》"
+            en: "Aristotle's Rhetoric [The Three Modes of Persuasion]",
+            es: "Retórica de Aristóteles [Los Tres Modos de Persuasión]",
+            zh: "亞里斯多德《修辭學》[三種說服方式]"
         };
 
         const paragrafus = {
-            id: 2,
+            id: 4,
             orationes: [
-                {
-                    id_orationis: 'o17',
-                    textus_graecus: "περὶ δὲ αὐτῆς ἤδη τῆς μεθόδου πειρώμεθα λέγειν, πῶς τε καὶ ἐκ τίνων δυνησόμεθα τυγχάνειν τῶν προκειμένων.",
-                    translationes: {
-                        es: "<strong>Español</strong>: Intentemos ahora hablar sobre el método en sí: cómo y a partir de qué elementos podremos alcanzar los fines propuestos.",
-                        en: "<strong>English</strong>: Let us now try to speak about the method itself: how and from what elements we will be able to achieve the proposed goals.",
-                        zh: "<strong>中文（繁體）</strong>: 現在讓我們試著談談方法本身：我們如何以及憑藉什麼才能夠達到預定的目標。"
-                    },
-                    verba: [
-                        { id_verbi: 'v17_1', terminus: 'περὶ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'sobre, acerca de', en: 'about, concerning', zh: '關於' } },
-                        { id_verbi: 'v17_2', terminus: 'δὲ', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'y, pero', en: 'and, but', zh: '而' } },
-                        { id_verbi: 'v17_3', terminus: 'αὐτῆς', analysis_morphologicus: 'Pronombre: genitivo femenino singular.', analysis_morphologicus_en: 'Pronoun: genitive feminine singular.', analysis_morphologicus_zh: '代名詞：屬格、陰性、單數。', significationes: { es: 'ella misma, sí', en: 'itself', zh: '它自己' } },
-                        { id_verbi: 'v17_4', terminus: 'ἤδη', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'ya, ahora', en: 'now, already', zh: '現在' } },
-                        { id_verbi: 'v17_5', terminus: 'τῆς', analysis_morphologicus: 'Artículo: genitivo femenino singular.', analysis_morphologicus_en: 'Article: genitive feminine singular.', analysis_morphologicus_zh: '冠詞：屬格、陰性、單數。', significationes: { es: 'del', en: 'of the', zh: '的' } },
-                        { id_verbi: 'v17_6', terminus: 'μεθόδου', analysis_morphologicus: 'Sustantivo: genitivo femenino singular.', analysis_morphologicus_en: 'Noun: genitive feminine singular.', analysis_morphologicus_zh: '名詞：屬格、陰性、單數。', significationes: { es: 'método', en: 'method', zh: '方法' } },
-                        { id_verbi: 'v17_7', terminus: 'πειρώμεθα', analysis_morphologicus: 'Verbo: 1ª pers. plural presente subjuntivo medio/pasivo de πειράομαι.', analysis_morphologicus_en: 'Verb: 1st pers. plural present subjunctive middle/passive of πειράομαι.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時虛擬式中間/被動語態，來自 πειράομαι。', significationes: { es: 'intentemos', en: 'let us try', zh: '讓我們試試' } },
-                        { id_verbi: 'v17_8', terminus: 'λέγειν,', analysis_morphologicus: 'Verbo: infinitivo presente activo de λέγω.', analysis_morphologicus_en: 'Verb: present active infinitive of λέγω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 λέγω。', significationes: { es: 'hablar', en: 'to speak', zh: '說' } },
-                        { id_verbi: 'v17_9', terminus: 'πῶς', analysis_morphologicus: 'Adverbio interrogativo.', analysis_morphologicus_en: 'Interrogative adverb.', analysis_morphologicus_zh: '疑問副詞。', significationes: { es: 'cómo', en: 'how', zh: '如何' } },
-                        { id_verbi: 'v17_10', terminus: 'τε', analysis_morphologicus: 'Partícula enclítica.', analysis_morphologicus_en: 'Enclitic particle.', analysis_morphologicus_zh: '後接語氣詞。', significationes: { es: 'y (correlativo)', en: 'and (correlative)', zh: '和' } },
-                        { id_verbi: 'v17_11', terminus: 'καὶ', analysis_morphologicus: 'Conjunción.', analysis_morphologicus_en: 'Conjunction.', analysis_morphologicus_zh: '連接詞。', significationes: { es: 'y, también', en: 'and, also', zh: '和，也' } },
-                        { id_verbi: 'v17_12', terminus: 'ἐκ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'de, a partir de', en: 'from, out of', zh: '從' } },
-                        { id_verbi: 'v17_13', terminus: 'τίνων', analysis_morphologicus: 'Pronombre interrogativo: genitivo plural.', analysis_morphologicus_en: 'Interrogative pronoun: genitive plural.', analysis_morphologicus_zh: '疑問代名詞：屬格、複數。', significationes: { es: 'de qué cosas', en: 'from what things', zh: '從什麼' } },
-                        { id_verbi: 'v17_14', terminus: 'δυνησόμεθα', analysis_morphologicus: 'Verbo: 1ª pers. plural futuro indicativo medio de δύναμαι.', analysis_morphologicus_en: 'Verb: 1st pers. plural future indicative middle of δύναμαι.', analysis_morphologicus_zh: '動詞：第一人稱複數未來時直陳式中間語態，來自 δύναμαι。', significationes: { es: 'podremos', en: 'we will be able', zh: '我們將能夠' } },
-                        { id_verbi: 'v17_15', terminus: 'τυγχάνειν', analysis_morphologicus: 'Verbo: infinitivo presente activo de τυγχάνω.', analysis_morphologicus_en: 'Verb: present active infinitive of τυγχάνω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 τυγχάνω。', significationes: { es: 'alcanzar, obtener', en: 'to hit, to obtain', zh: '達到' } },
-                        { id_verbi: 'v17_16', terminus: 'τῶν', analysis_morphologicus: 'Artículo: genitivo plural.', analysis_morphologicus_en: 'Article: genitive plural.', analysis_morphologicus_zh: '冠詞：屬格、複數。', significationes: { es: 'de los', en: 'of the', zh: '的' } },
-                        { id_verbi: 'v17_17', terminus: 'προκειμένων.', analysis_morphologicus: 'Participio: presente medio/pasivo, genitivo neutro plural de πρόκειμαι.', analysis_morphologicus_en: 'Participle: present middle/passive, genitive neuter plural of πρόκειμαι.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，屬格、中性、複數，來自 πρόκειμαι。', significationes: { es: 'propuestos, establecidos', en: 'set forth, proposed', zh: '預定的' } }
-                    ]
-                },
-                {
-                    id_orationis: 'o18',
-                    textus_graecus: "πάλιν οὖν οἷον ἐξ ὑπαρχῆς ὁρισάμενοι αὐτὴν τίς ἐστι, λέγωμεν τὰ λοιπά.",
-                    translationes: {
-                        es: "<strong>Español</strong>: Así pues, como si empezáramos de nuevo, tras definir qué es, digamos lo demás.",
-                        en: "<strong>English</strong>: Therefore, as if from a new beginning, having defined what it is, let us speak of what remains.",
-                        zh: "<strong>中文（繁體）</strong>: 因此，讓我們重新開始，在定義了它是什麼之後，再討論其餘的部分。"
-                    },
-                    verba: [
-                        { id_verbi: 'v18_1', terminus: 'πάλιν', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'de nuevo', en: 'again', zh: '再次' } },
-                        { id_verbi: 'v18_2', terminus: 'οὖν', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'así pues', en: 'therefore, then', zh: '那麼' } },
-                        { id_verbi: 'v18_3', terminus: 'οἷον', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'como, por así decir', en: 'as it were, so to speak', zh: '彷彿' } },
-                        { id_verbi: 'v18_4', terminus: 'ἐξ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'de, desde', en: 'from, out of', zh: '從' } },
-                        { id_verbi: 'v18_5', terminus: 'ὑπαρχῆς', analysis_morphologicus: 'Sustantivo: genitivo femenino singular (en frase adverbial).', analysis_morphologicus_en: 'Noun: genitive feminine singular (in adverbial phrase).', analysis_morphologicus_zh: '名詞：屬格、陰性、單數 (用於副詞片語)。', significationes: { es: 'de un principio, de nuevo', en: 'from the beginning', zh: '從頭開始' } },
-                        { id_verbi: 'v18_6', terminus: 'ὁρισάμενοι', analysis_morphologicus: 'Participio: aoristo medio, nominativo masculino plural de ὁρίζω.', analysis_morphologicus_en: 'Participle: aorist middle, nominative masculine plural of ὁρίζω.', analysis_morphologicus_zh: '分詞：不定過去時中間語態，主格、陽性、複數，來自 ὁρίζω。', significationes: { es: 'habiendo definido', en: 'having defined', zh: '在定義了之後' } },
-                        { id_verbi: 'v18_7', terminus: 'αὐτὴν', analysis_morphologicus: 'Pronombre: acusativo femenino singular.', analysis_morphologicus_en: 'Pronoun: accusative feminine singular.', analysis_morphologicus_zh: '代名詞：賓格、陰性、單數。', significationes: { es: 'la, a ella', en: 'it, her', zh: '它' } },
-                        { id_verbi: 'v18_8', terminus: 'τίς', analysis_morphologicus: 'Pronombre interrogativo: nominativo masculino/femenino singular.', analysis_morphologicus_en: 'Interrogative pronoun: nominative masculine/feminine singular.', analysis_morphologicus_zh: '疑問代名詞：主格、陽性/陰性、單數。', significationes: { es: 'qué, quién', en: 'what, who', zh: '什麼' } },
-                        { id_verbi: 'v18_9', terminus: 'ἐστι,', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de εἰμί.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of εἰμί.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 εἰμί。', significationes: { es: 'es', en: 'is', zh: '是' } },
-                        { id_verbi: 'v18_10', terminus: 'λέγωμεν', analysis_morphologicus: 'Verbo: 1ª pers. plural presente subjuntivo activo de λέγω.', analysis_morphologicus_en: 'Verb: 1st pers. plural present subjunctive active of λέγω.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時虛擬式主動語態，來自 λέγω。', significationes: { es: 'digamos', en: 'let us say', zh: '讓我們說' } },
-                        { id_verbi: 'v18_11', terminus: 'τὰ', analysis_morphologicus: 'Artículo: acusativo neutro plural.', analysis_morphologicus_en: 'Article: accusative neuter plural.', analysis_morphologicus_zh: '冠詞：賓格、中性、複數。', significationes: { es: 'las (cosas)', en: 'the (things)', zh: '那些' } },
-                        { id_verbi: 'v18_12', terminus: 'λοιπά.', analysis_morphologicus: 'Adjetivo: acusativo neutro plural.', analysis_morphologicus_en: 'Adjective: accusative neuter plural.', analysis_morphologicus_zh: '形容詞：賓格、中性、複數。', significationes: { es: 'restantes', en: 'remaining', zh: '其餘的' } }
-                    ]
-                },
                 {
                     id_orationis: 'o19',
                     textus_graecus: "Ἔστω δὴ ἡ ῥητορικὴ δύναμις περὶ ἕκαστον τοῦ θεωρῆσαι τὸ ἐνδεχόμενον πιθανόν.",
@@ -319,6 +268,289 @@
                         { id_verbi: 'v24_24', terminus: 'τὰ', analysis_morphologicus: 'Artículo: acusativo neutro plural.', analysis_morphologicus_en: 'Article: accusative neuter plural.', analysis_morphologicus_zh: '冠詞：賓格、中性、複數。', significationes: { es: 'las (otras cosas)', en: 'the (other things)', zh: '那些' } },
                         { id_verbi: 'v24_25', terminus: 'δὲ', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'y, pero', en: 'and, but', zh: '而' } },
                         { id_verbi: 'v24_26', terminus: 'εὑρεῖν.', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de εὑρίσκω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of εὑρίσκω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 εὑρίσκω。', significationes: { es: 'inventar, encontrar', en: 'to find, to invent', zh: '發明' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o30',
+                    textus_graecus: "τῶν δὲ διὰ τοῦ λόγου ποριζομένων πίστεων τρία εἴδη ἔστιν·",
+                    translationes: {
+                        es: "<strong>Español</strong>: De las pruebas que se procuran por medio del discurso hay tres especies.",
+                        en: "<strong>English</strong>: Of the proofs provided through speech there are three kinds.",
+                        zh: "<strong>中文（繁體）</strong>: 透過言說所提供的證明有三種。"
+                    },
+                    verba: [
+                        { id_verbi: 'v30_1', terminus: 'τῶν', analysis_morphologicus: 'Artículo: genitivo plural.', analysis_morphologicus_en: 'Article: genitive plural.', analysis_morphologicus_zh: '冠詞：屬格、複數。', significationes: { es: 'de las', en: 'of the', zh: '的' } },
+                        { id_verbi: 'v30_2', terminus: 'δὲ', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'y, pero', en: 'and, but', zh: '而' } },
+                        { id_verbi: 'v30_3', terminus: 'διὰ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'a través de', en: 'through', zh: '透過' } },
+                        { id_verbi: 'v30_4', terminus: 'τοῦ', analysis_morphologicus: 'Artículo: genitivo masculino singular.', analysis_morphologicus_en: 'Article: genitive masculine singular.', analysis_morphologicus_zh: '冠詞：屬格、陽性、單數。', significationes: { es: 'del', en: 'of the', zh: '的' } },
+                        { id_verbi: 'v30_5', terminus: 'λόγου', analysis_morphologicus: 'Sustantivo: genitivo masculino singular.', analysis_morphologicus_en: 'Noun: genitive masculine singular.', analysis_morphologicus_zh: '名詞：屬格、陽性、單數。', significationes: { es: 'discurso', en: 'speech, argument', zh: '言說' } },
+                        { id_verbi: 'v30_6', terminus: 'ποριζομένων', analysis_morphologicus: 'Participio: presente medio/pasivo, genitivo femenino plural de πορίζω.', analysis_morphologicus_en: 'Participle: present middle/passive, genitive feminine plural of πορίζω.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，屬格、陰性、複數，來自 πορίζω。', significationes: { es: 'que son procuradas', en: 'that are provided', zh: '被提供的' } },
+                        { id_verbi: 'v30_7', terminus: 'πίστεων', analysis_morphologicus: 'Sustantivo: genitivo femenino plural.', analysis_morphologicus_en: 'Noun: genitive feminine plural.', analysis_morphologicus_zh: '名詞：屬格、陰性、複數。', significationes: { es: 'pruebas', en: 'proofs', zh: '證明' } },
+                        { id_verbi: 'v30_8', terminus: 'τρία', analysis_morphologicus: 'Adjetivo numeral: nominativo/acusativo neutro.', analysis_morphologicus_en: 'Numeral adjective: nominative/accusative neuter.', analysis_morphologicus_zh: '數詞形容詞：主格/賓格、中性。', significationes: { es: 'tres', en: 'three', zh: '三' } },
+                        { id_verbi: 'v30_9', terminus: 'εἴδη', analysis_morphologicus: 'Sustantivo: nominativo/acusativo neutro plural.', analysis_morphologicus_en: 'Noun: nominative/accusative neuter plural.', analysis_morphologicus_zh: '名詞：主格/賓格、中性、複數。', significationes: { es: 'especies, tipos', en: 'kinds, species', zh: '種類' } },
+                        { id_verbi: 'v30_10', terminus: 'ἔστιν·', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de εἰμί.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of εἰμί.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 εἰμί。', significationes: { es: 'hay', en: 'there are', zh: '有' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o31',
+                    textus_graecus: "αἱ μὲν γάρ εἰσιν ἐν τῷ ἤθει τοῦ λέγοντος, αἱ δὲ ἐν τῷ τὸν ἀκροατὴν διαθεῖναί πως, αἱ δὲ ἐν αὐτῷ τῷ λόγῳ διὰ τοῦ δεικνύναι ἢ φαίνεσθαι δεικνύναι.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Unas residen en el carácter del que habla, otras en poner al oyente en una cierta disposición, y otras en el propio discurso, a través de lo que éste demuestra o parece demostrar.",
+                        en: "<strong>English</strong>: Some are in the character of the speaker, some in putting the hearer into a certain frame of mind, and some in the speech itself, by means of showing or seeming to show something.",
+                        zh: "<strong>中文（繁體）</strong>: 有些在於說話者的品格，有些在於使聽者處於某種心境，有些則在於言說本身，通過證明或看似證明的方式。"
+                    },
+                    verba: [
+                        { id_verbi: 'v31_1', terminus: 'αἱ', analysis_morphologicus: 'Artículo: nominativo femenino plural.', analysis_morphologicus_en: 'Article: nominative feminine plural.', analysis_morphologicus_zh: '冠詞：主格、陰性、複數。', significationes: { es: 'unas', en: 'some', zh: '有些' } },
+                        { id_verbi: 'v31_2', terminus: 'μὲν', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: '(contraste)', en: '(contrast)', zh: '(對比)' } },
+                        { id_verbi: 'v31_3', terminus: 'γάρ', analysis_morphologicus: 'Conjunción postpositiva.', analysis_morphologicus_en: 'Postpositive conjunction.', analysis_morphologicus_zh: '後置連接詞。', significationes: { es: 'pues', en: 'for', zh: '因為' } },
+                        { id_verbi: 'v31_4', terminus: 'εἰσιν', analysis_morphologicus: 'Verbo: 3ª pers. plural presente indicativo activo de εἰμί.', analysis_morphologicus_en: 'Verb: 3rd pers. plural present indicative active of εἰμί.', analysis_morphologicus_zh: '動詞：第三人稱複數現在時直陳式主動語態，來自 εἰμί。', significationes: { es: 'están', en: 'are', zh: '在於' } },
+                        { id_verbi: 'v31_5', terminus: 'ἐν', analysis_morphologicus: 'Preposición de dativo.', analysis_morphologicus_en: 'Preposition (takes dative).', analysis_morphologicus_zh: '介詞 (搭配與格)。', significationes: { es: 'en', en: 'in', zh: '在' } },
+                        { id_verbi: 'v31_6', terminus: 'τῷ', analysis_morphologicus: 'Artículo: dativo masculino/neutro singular.', analysis_morphologicus_en: 'Article: dative masculine/neuter singular.', analysis_morphologicus_zh: '冠詞：與格、陽性/中性、單數。', significationes: { es: 'el', en: 'the', zh: '那個' } },
+                        { id_verbi: 'v31_7', terminus: 'ἤθει', analysis_morphologicus: 'Sustantivo: dativo neutro singular.', analysis_morphologicus_en: 'Noun: dative neuter singular.', analysis_morphologicus_zh: '名詞：與格、中性、單數。', significationes: { es: 'carácter', en: 'character', zh: '品格' } },
+                        { id_verbi: 'v31_8', terminus: 'λέγοντος,', analysis_morphologicus: 'Participio: presente activo, genitivo masculino singular de λέγω.', analysis_morphologicus_en: 'Participle: present active, genitive masculine singular of λέγω.', analysis_morphologicus_zh: '分詞：現在時主動語態，屬格、陽性、單數，來自 λέγω。', significationes: { es: 'del que habla', en: 'of the speaker', zh: '說話者的' } },
+                        { id_verbi: 'v31_9', terminus: 'ἀκροατὴν', analysis_morphologicus: 'Sustantivo: acusativo masculino singular.', analysis_morphologicus_en: 'Noun: accusative masculine singular.', analysis_morphologicus_zh: '名詞：賓格、陽性、單數。', significationes: { es: 'oyente', en: 'hearer', zh: '聽者' } },
+                        { id_verbi: 'v31_10', terminus: 'διαθεῖναί', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de διατίθημι.', analysis_morphologicus_en: 'Verb: aorist active infinitive of διατίθημι.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 διατίθημι。', significationes: { es: 'poner en disposición', en: 'to put in a frame of mind', zh: '使處於' } },
+                        { id_verbi: 'v31_11', terminus: 'πως,', analysis_morphologicus: 'Adverbio indefinido enclítico.', analysis_morphologicus_en: 'Indefinite enclitic adverb.', analysis_morphologicus_zh: '不定後接副詞。', significationes: { es: 'de algún modo', en: 'somehow, in some way', zh: '某種' } },
+                        { id_verbi: 'v31_12', terminus: 'αὐτῷ', analysis_morphologicus: 'Pronombre: dativo masculino/neutro singular.', analysis_morphologicus_en: 'Pronoun: dative masculine/neuter singular.', analysis_morphologicus_zh: '代名詞：與格、陽性/中性、單數。', significationes: { es: 'mismo', en: 'itself', zh: '本身' } },
+                        { id_verbi: 'v31_13', terminus: 'λόγῳ', analysis_morphologicus: 'Sustantivo: dativo masculino singular.', analysis_morphologicus_en: 'Noun: dative masculine singular.', analysis_morphologicus_zh: '名詞：與格、陽性、單數。', significationes: { es: 'discurso', en: 'speech', zh: '言說' } },
+                        { id_verbi: 'v31_14', terminus: 'δεικνύναι', analysis_morphologicus: 'Verbo: infinitivo presente activo de δείκνυμι.', analysis_morphologicus_en: 'Verb: present active infinitive of δείκνυμι.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 δείκνυμι。', significationes: { es: 'demostrar', en: 'to show, to prove', zh: '證明' } },
+                        { id_verbi: 'v31_15', terminus: 'ἢ', analysis_morphologicus: 'Conjunción disyuntiva.', analysis_morphologicus_en: 'Disjunctive conjunction.', analysis_morphologicus_zh: '選擇連接詞。', significationes: { es: 'o', en: 'or', zh: '或者' } },
+                        { id_verbi: 'v31_16', terminus: 'φαίνεσθαι', analysis_morphologicus: 'Verbo: infinitivo presente medio/pasivo de φαίνω.', analysis_morphologicus_en: 'Verb: present middle/passive infinitive of φαίνω.', analysis_morphologicus_zh: '動詞：現在時中間/被動語態不定式，來自 φαίνω。', significationes: { es: 'parecer', en: 'to seem, to appear', zh: '看似' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o32',
+                    textus_graecus: "διὰ μὲν οὖν τοῦ ἤθους, ὅταν οὕτω λεχθῇ ὁ λόγος ὥστε ἀξιόπιστον ποιῆσαι τὸν λέγοντα·",
+                    translationes: {
+                        es: "<strong>Español</strong>: A través del carácter, pues, cuando el discurso se pronuncia de tal manera que hace al orador digno de crédito.",
+                        en: "<strong>English</strong>: Through character, then, when the speech is spoken in such a way as to make the speaker worthy of belief.",
+                        zh: "<strong>中文（繁體）</strong>: 那麼，透過品格，是指當言說以一種能使說話者值得信賴的方式被表達出來時。"
+                    },
+                    verba: [
+                        { id_verbi: 'v32_1', terminus: 'ὅταν', analysis_morphologicus: 'Conjunción temporal + ἄν.', analysis_morphologicus_en: 'Temporal conjunction + ἄν.', analysis_morphologicus_zh: '時間連接詞 + ἄν。', significationes: { es: 'cuando', en: 'whenever', zh: '當' } },
+                        { id_verbi: 'v32_2', terminus: 'οὕτω', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'así, de tal modo', en: 'so, in such a way', zh: '如此' } },
+                        { id_verbi: 'v32_3', terminus: 'λεχθῇ', analysis_morphologicus: 'Verbo: 3ª pers. sing. aoristo subjuntivo pasivo de λέγω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. aorist subjunctive passive of λέγω.', analysis_morphologicus_zh: '動詞：第三人稱單數不定過去時虛擬式被動語態，來自 λέγω。', significationes: { es: 'sea dicho', en: 'it is said', zh: '被說出' } },
+                        { id_verbi: 'v32_4', terminus: 'ὁ', analysis_morphologicus: 'Artículo: nominativo masculino singular.', analysis_morphologicus_en: 'Article: nominative masculine singular.', analysis_morphologicus_zh: '冠詞：主格、陽性、單數。', significationes: { es: 'el', en: 'the', zh: '那個' } },
+                        { id_verbi: 'v32_5', terminus: 'ὥστε', analysis_morphologicus: 'Conjunción consecutiva.', analysis_morphologicus_en: 'Consecutive conjunction.', analysis_morphologicus_zh: '結果連接詞。', significationes: { es: 'de modo que', en: 'so as to', zh: '以致於' } },
+                        { id_verbi: 'v32_6', terminus: 'ἀξιόπιστον', analysis_morphologicus: 'Adjetivo: acusativo masculino singular.', analysis_morphologicus_en: 'Adjective: accusative masculine singular.', analysis_morphologicus_zh: '形容詞：賓格、陽性、單數。', significationes: { es: 'digno de crédito', en: 'worthy of belief, credible', zh: '值得信賴的' } },
+                        { id_verbi: 'v32_7', terminus: 'ποιῆσαι', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de ποιέω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of ποιέω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 ποιέω。', significationes: { es: 'hacer', en: 'to make', zh: '使成為' } },
+                        { id_verbi: 'v32_8', terminus: 'τὸν', analysis_morphologicus: 'Artículo: acusativo masculino singular.', analysis_morphologicus_en: 'Article: accusative masculine singular.', analysis_morphologicus_zh: '冠詞：賓格、陽性、單數。', significationes: { es: 'al', en: 'the', zh: '那個' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o33',
+                    textus_graecus: "τοῖς γὰρ ἐπιεικέσι πιστεύομεν μᾶλλον καὶ θᾶττον, περὶ πάντων μὲν ἁπλῶς, ἐν οἷς δὲ τὸ ἀκριβὲς μὴ ἔστιν ἀλλὰ τὸ ἀμφιδοξεῖν, καὶ παντελῶς.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues a las personas decentes las creemos más y más rápidamente, sobre todas las cosas en general, y de manera absoluta en aquellas en las que no hay certeza sino duda.",
+                        en: "<strong>English</strong>: For we believe decent people more and more quickly, about all things in general, and completely in cases where there is no certainty but room for doubt.",
+                        zh: "<strong>中文（繁體）</strong>: 因為我們更傾向於且更迅速地相信正派的人，在所有事情上都是如此，而在沒有確定性只有懷疑餘地的情況下，則完全相信他們。"
+                    },
+                    verba: [
+                        { id_verbi: 'v33_1', terminus: 'τοῖς', analysis_morphologicus: 'Artículo: dativo masculino/neutro plural.', analysis_morphologicus_en: 'Article: dative masculine/neuter plural.', analysis_morphologicus_zh: '冠詞：與格、陽性/中性、複數。', significationes: { es: 'a los', en: 'to the', zh: '對那些' } },
+                        { id_verbi: 'v33_2', terminus: 'ἐπιεικέσι', analysis_morphologicus: 'Adjetivo: dativo masculino/neutro plural.', analysis_morphologicus_en: 'Adjective: dative masculine/neuter plural.', analysis_morphologicus_zh: '形容詞：與格、陽性/中性、複數。', significationes: { es: 'decentes, equitativos', en: 'decent, fair-minded', zh: '正派的' } },
+                        { id_verbi: 'v33_3', terminus: 'πιστεύομεν', analysis_morphologicus: 'Verbo: 1ª pers. plural presente indicativo activo de πιστεύω.', analysis_morphologicus_en: 'Verb: 1st pers. plural present indicative active of πιστεύω.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時直陳式主動語態，來自 πιστεύω。', significationes: { es: 'creemos', en: 'we believe', zh: '我們相信' } },
+                        { id_verbi: 'v33_4', terminus: 'μᾶλλον', analysis_morphologicus: 'Adverbio (comparativo).', analysis_morphologicus_en: 'Adverb (comparative).', analysis_morphologicus_zh: '副詞 (比較級)。', significationes: { es: 'más', en: 'more', zh: '更' } },
+                        { id_verbi: 'v33_5', terminus: 'θᾶττον,', analysis_morphologicus: 'Adverbio (comparativo).', analysis_morphologicus_en: 'Adverb (comparative).', analysis_morphologicus_zh: '副詞 (比較級)。', significationes: { es: 'más rápidamente', en: 'more quickly', zh: '更迅速地' } },
+                        { id_verbi: 'v33_6', terminus: 'πάντων', analysis_morphologicus: 'Adjetivo: genitivo plural.', analysis_morphologicus_en: 'Adjective: genitive plural.', analysis_morphologicus_zh: '形容詞：屬格、複數。', significationes: { es: 'de todas las cosas', en: 'of all things', zh: '所有事情' } },
+                        { id_verbi: 'v33_7', terminus: 'ἁπλῶς,', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'en general, simplemente', en: 'simply, in general', zh: '總體上' } },
+                        { id_verbi: 'v33_8', terminus: 'οἷς', analysis_morphologicus: 'Pronombre relativo: dativo plural.', analysis_morphologicus_en: 'Relative pronoun: dative plural.', analysis_morphologicus_zh: '關係代名詞：與格、複數。', significationes: { es: 'en los cuales', en: 'in which', zh: '在那些情況下' } },
+                        { id_verbi: 'v33_9', terminus: 'ἀκριβὲς', analysis_morphologicus: 'Adjetivo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: nominative/accusative neuter singular.', analysis_morphologicus_zh: '形容詞：主格/賓格、中性、單數。', significationes: { es: 'lo exacto, la certeza', en: 'the exact, certainty', zh: '確定性' } },
+                        { id_verbi: 'v33_10', terminus: 'ἀμφιδοξεῖν,', analysis_morphologicus: 'Verbo: infinitivo presente activo de ἀμφιδοξέω.', analysis_morphologicus_en: 'Verb: present active infinitive of ἀμφιδοξέω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 ἀμφιδοξέω。', significationes: { es: 'dudar, haber controversia', en: 'to doubt, to be of two minds', zh: '懷疑' } },
+                        { id_verbi: 'v33_11', terminus: 'παντελῶς.', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'absolutamente', en: 'completely, absolutely', zh: '完全地' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o34',
+                    textus_graecus: "δεῖ δὲ καὶ τοῦτο συμβαίνειν διὰ τοῦ λόγου, ἀλλὰ μὴ διὰ τοῦ προδεδοξάσθαι ποιόν τινα εἶναι τὸν λέγοντα·",
+                    translationes: {
+                        es: "<strong>Español</strong>: Y es preciso que esto suceda por medio del discurso, y no porque se tenga una opinión previa sobre cómo es el orador.",
+                        en: "<strong>English</strong>: And this must result from the speech itself, not from a previous opinion about the speaker's character.",
+                        zh: "<strong>中文（繁體）</strong>: 這必須是言說本身的結果，而不是來自於對說話者品格的先前看法。"
+                    },
+                    verba: [
+                        { id_verbi: 'v34_1', terminus: 'δεῖ', analysis_morphologicus: 'Verbo (impersonal).', analysis_morphologicus_en: 'Verb (impersonal).', analysis_morphologicus_zh: '無人稱動詞。', significationes: { es: 'es preciso', en: 'it is necessary', zh: '必須' } },
+                        { id_verbi: 'v34_2', terminus: 'τοῦτο', analysis_morphologicus: 'Pronombre demostrativo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Demonstrative pronoun: nominative/accusative neuter singular.', analysis_morphologicus_zh: '指示代名詞：主格/賓格、中性、單數。', significationes: { es: 'esto', en: 'this', zh: '這個' } },
+                        { id_verbi: 'v34_3', terminus: 'συμβαίνειν', analysis_morphologicus: 'Verbo: infinitivo presente activo de συμβαίνω.', analysis_morphologicus_en: 'Verb: present active infinitive of συμβαίνω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 συμβαίνω。', significationes: { es: 'suceder, ocurrir', en: 'to happen, to result', zh: '發生' } },
+                        { id_verbi: 'v34_4', terminus: 'προδεδοξάσθαι', analysis_morphologicus: 'Verbo: infinitivo perfecto medio/pasivo de προδοξάζω.', analysis_morphologicus_en: 'Verb: perfect middle/passive infinitive of προδοξάζω.', analysis_morphologicus_zh: '動詞：完成時中間/被動語態不定式，來自 προδοξάζω。', significationes: { es: 'haber opinado previamente', en: 'to have a previous opinion', zh: '有先前的看法' } },
+                        { id_verbi: 'v34_5', terminus: 'ποιόν', analysis_morphologicus: 'Adjetivo interrogativo/indefinido: acusativo masculino/neutro singular.', analysis_morphologicus_en: 'Interrogative/indefinite adjective: accusative masculine/neuter singular.', analysis_morphologicus_zh: '疑問/不定形容詞：賓格、陽性/中性、單數。', significationes: { es: 'de qué clase', en: 'of what sort', zh: '什麼樣的' } },
+                        { id_verbi: 'v34_6', terminus: 'τινα', analysis_morphologicus: 'Pronombre indefinido: acusativo masculino/femenino singular.', analysis_morphologicus_en: 'Indefinite pronoun: accusative masculine/feminine singular.', analysis_morphologicus_zh: '不定代名詞：賓格、陽性/陰性、單數。', significationes: { es: 'cierto', en: 'a certain', zh: '某種' } },
+                        { id_verbi: 'v34_7', terminus: 'εἶναι', analysis_morphologicus: 'Verbo: infinitivo presente de εἰμί.', analysis_morphologicus_en: 'Verb: present infinitive of εἰμί.', analysis_morphologicus_zh: '動詞：現在時不定式，來自 εἰμί。', significationes: { es: 'ser', en: 'to be', zh: '是' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o35',
+                    textus_graecus: "οὐ γάρ, ὥσπερ ἔνιοι τῶν τεχνολογούντων, ‹οὐ› τίθεμεν ἐν τῇ τέχνῃ καὶ τὴν ἐπιείκειαν τοῦ λέγοντος, ὡς οὐδὲν συμβαλλομένην πρὸς τὸ πιθανόν, ἀλλὰ σχεδὸν ὡς εἰπεῖν κυριωτάτην ἔχει πίστιν τὸ ἦθος.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues no incluimos en el arte, como hacen algunos tratadistas, la decencia del orador, como si no contribuyera en nada a la persuasión, sino que, por así decirlo, el carácter posee la prueba más soberana.",
+                        en: "<strong>English</strong>: For we do not, as some writers of arts of speech do, assume the decency of the speaker as part of the art, as if it contributes nothing to persuasiveness; rather, character holds, so to speak, the most authoritative proof.",
+                        zh: "<strong>中文（繁體）</strong>: 因為我們不像某些修辭學家那樣，將說話者的正直品格視為藝術的一部分，好像它對說服力毫無貢獻；相反，可以說，品格擁有最具權威性的證明。"
+                    },
+                    verba: [
+                        { id_verbi: 'v35_1', terminus: 'ἔνιοι', analysis_morphologicus: 'Pronombre indefinido: nominativo masculino plural.', analysis_morphologicus_en: 'Indefinite pronoun: nominative masculine plural.', analysis_morphologicus_zh: '不定代名詞：主格、陽性、複數。', significationes: { es: 'algunos', en: 'some', zh: '一些人' } },
+                        { id_verbi: 'v35_2', terminus: 'τεχνολογούντων,', analysis_morphologicus: 'Participio: presente activo, genitivo masculino plural de τεχνολογέω.', analysis_morphologicus_en: 'Participle: present active, genitive masculine plural of τεχνολογέω.', analysis_morphologicus_zh: '分詞：現在時主動語態，屬格、陽性、複數，來自 τεχνολογέω。', significationes: { es: 'de los que escriben tratados', en: 'of the writers of arts', zh: '修辭學家的' } },
+                        { id_verbi: 'v35_3', terminus: 'τίθεμεν', analysis_morphologicus: 'Verbo: 1ª pers. plural presente indicativo activo de τίθημι.', analysis_morphologicus_en: 'Verb: 1st pers. plural present indicative active of τίθημι.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時直陳式主動語態，來自 τίθημι。', significationes: { es: 'ponemos, incluimos', en: 'we place, we include', zh: '我們放置' } },
+                        { id_verbi: 'v35_4', terminus: 'τέχνῃ', analysis_morphologicus: 'Sustantivo: dativo femenino singular.', analysis_morphologicus_en: 'Noun: dative feminine singular.', analysis_morphologicus_zh: '名詞：與格、陰性、單數。', significationes: { es: 'arte', en: 'art', zh: '藝術' } },
+                        { id_verbi: 'v35_5', terminus: 'ἐπιείκειαν', analysis_morphologicus: 'Sustantivo: acusativo femenino singular.', analysis_morphologicus_en: 'Noun: accusative feminine singular.', analysis_morphologicus_zh: '名詞：賓格、陰性、單數。', significationes: { es: 'decencia, equidad', en: 'decency, fairness', zh: '正直' } },
+                        { id_verbi: 'v35_6', terminus: 'οὐδὲν', analysis_morphologicus: 'Pronombre indefinido: acusativo neutro singular.', analysis_morphologicus_en: 'Indefinite pronoun: accusative neuter singular.', analysis_morphologicus_zh: '不定代名詞：賓格、中性、單數。', significationes: { es: 'nada', en: 'nothing', zh: '沒有什麼' } },
+                        { id_verbi: 'v35_7', terminus: 'συμβαλλομένην', analysis_morphologicus: 'Participio: presente medio, acusativo femenino singular de συμβάλλω.', analysis_morphologicus_en: 'Participle: present middle, accusative feminine singular of συμβάλλω.', analysis_morphologicus_zh: '分詞：現在時中間語態，賓格、陰性、單數，來自 συμβάλλω。', significationes: { es: 'contribuyendo', en: 'contributing', zh: '貢獻' } },
+                        { id_verbi: 'v35_8', terminus: 'σχεδὸν', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'casi, por así decir', en: 'almost, so to speak', zh: '幾乎' } },
+                        { id_verbi: 'v35_9', terminus: 'κυριωτάτην', analysis_morphologicus: 'Adjetivo (superlativo): acusativo femenino singular.', analysis_morphologicus_en: 'Adjective (superlative): accusative feminine singular.', analysis_morphologicus_zh: '形容詞 (最高級)：賓格、陰性、單數。', significationes: { es: 'la más autorizada, soberana', en: 'most authoritative', zh: '最具權威性的' } },
+                        { id_verbi: 'v35_10', terminus: 'ἔχει', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de ἔχω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of ἔχω.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 ἔχω。', significationes: { es: 'tiene, posee', en: 'it has, it holds', zh: '擁有' } },
+                        { id_verbi: 'v35_11', terminus: 'πίστιν', analysis_morphologicus: 'Sustantivo: acusativo femenino singular.', analysis_morphologicus_en: 'Noun: accusative feminine singular.', analysis_morphologicus_zh: '名詞：賓格、陰性、單數。', significationes: { es: 'prueba', en: 'proof', zh: '證明' } },
+                        { id_verbi: 'v35_12', terminus: 'ἦθος.', analysis_morphologicus: 'Sustantivo: nominativo neutro singular.', analysis_morphologicus_en: 'Noun: nominative neuter singular.', analysis_morphologicus_zh: '名詞：主格、中性、單數。', significationes: { es: 'carácter', en: 'character', zh: '品格' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o36',
+                    textus_graecus: "διὰ δὲ τῶν ἀκροατῶν, ὅταν εἰς πάθος ὑπὸ τοῦ λόγου προαχθῶσιν·",
+                    translationes: {
+                        es: "<strong>Español</strong>: A través de los oyentes, cuando son llevados a una pasión por el discurso.",
+                        en: "<strong>English</strong>: Through the hearers, when they are led to passion by the speech.",
+                        zh: "<strong>中文（繁體）</strong>: 透過聽者，是指當他們被言說引導至某種情感時。"
+                    },
+                    verba: [
+                        { id_verbi: 'v36_1', terminus: 'ἀκροατῶν,', analysis_morphologicus: 'Sustantivo: genitivo masculino plural.', analysis_morphologicus_en: 'Noun: genitive masculine plural.', analysis_morphologicus_zh: '名詞：屬格、陽性、複數。', significationes: { es: 'de los oyentes', en: 'of the hearers', zh: '聽者的' } },
+                        { id_verbi: 'v36_2', terminus: 'πάθος', analysis_morphologicus: 'Sustantivo: acusativo neutro singular.', analysis_morphologicus_en: 'Noun: accusative neuter singular.', analysis_morphologicus_zh: '名詞：賓格、中性、單數。', significationes: { es: 'pasión, emoción', en: 'passion, emotion', zh: '情感' } },
+                        { id_verbi: 'v36_3', terminus: 'ὑπὸ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'por (agente)', en: 'by (agent)', zh: '被' } },
+                        { id_verbi: 'v36_4', terminus: 'προαχθῶσιν·', analysis_morphologicus: 'Verbo: 3ª pers. plural aoristo subjuntivo pasivo de προάγω.', analysis_morphologicus_en: 'Verb: 3rd pers. plural aorist subjunctive passive of προάγω.', analysis_morphologicus_zh: '動詞：第三人稱複數不定過去時虛擬式被動語態，來自 προάγω。', significationes: { es: 'sean llevados', en: 'they are led', zh: '他們被引導' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o37',
+                    textus_graecus: "οὐ γὰρ ὁμοίως ἀποδίδομεν τὰς κρίσεις λυπούμενοι καὶ χαίροντες, ἢ φιλοῦντες καὶ μισοῦντες·",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues no emitimos nuestros juicios de la misma manera cuando sentimos pena que cuando nos alegramos, o cuando amamos que cuando odiamos.",
+                        en: "<strong>English</strong>: For we do not give our judgments in the same way when we are grieving and rejoicing, or when we are loving and hating.",
+                        zh: "<strong>中文（繁體）</strong>: 因為我們在悲傷和喜悅，或在愛與恨時，所做的判斷是不同的。"
+                    },
+                    verba: [
+                        { id_verbi: 'v37_1', terminus: 'ὁμοίως', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'de la misma manera', en: 'in the same way', zh: '同樣地' } },
+                        { id_verbi: 'v37_2', terminus: 'ἀποδίδομεν', analysis_morphologicus: 'Verbo: 1ª pers. plural presente indicativo activo de ἀποδίδωμι.', analysis_morphologicus_en: 'Verb: 1st pers. plural present indicative active of ἀποδίδωμι.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時直陳式主動語態，來自 ἀποδίδωμι。', significationes: { es: 'emitimos, damos', en: 'we give, we render', zh: '我們給出' } },
+                        { id_verbi: 'v37_3', terminus: 'λυπούμενοι', analysis_morphologicus: 'Participio: presente medio/pasivo, nominativo masculino plural de λυπέω.', analysis_morphologicus_en: 'Participle: present middle/passive, nominative masculine plural of λυπέω.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，主格、陽性、複數，來自 λυπέω。', significationes: { es: 'sintiendo pena', en: 'grieving', zh: '悲傷時' } },
+                        { id_verbi: 'v37_4', terminus: 'χαίροντες,', analysis_morphologicus: 'Participio: presente activo, nominativo masculino plural de χαίρω.', analysis_morphologicus_en: 'Participle: present active, nominative masculine plural of χαίρω.', analysis_morphologicus_zh: '分詞：現在時主動語態，主格、陽性、複數，來自 χαίρω。', significationes: { es: 'alegrándose', en: 'rejoicing', zh: '喜悅時' } },
+                        { id_verbi: 'v37_5', terminus: 'φιλοῦντες', analysis_morphologicus: 'Participio: presente activo, nominativo masculino plural de φιλέω.', analysis_morphologicus_en: 'Participle: present active, nominative masculine plural of φιλέω.', analysis_morphologicus_zh: '分詞：現在時主動語態，主格、陽性、複數，來自 φιλέω。', significationes: { es: 'amando', en: 'loving', zh: '愛時' } },
+                        { id_verbi: 'v37_6', terminus: 'μισοῦντες·', analysis_morphologicus: 'Participio: presente activo, nominativo masculino plural de μισέω.', analysis_morphologicus_en: 'Participle: present active, nominative masculine plural of μισέω.', analysis_morphologicus_zh: '分詞：現在時主動語態，主格、陽性、複數，來自 μισέω。', significationes: { es: 'odiando', en: 'hating', zh: '恨時' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o38',
+                    textus_graecus: "πρὸς ὃ καὶ μόνον πειρᾶσθαί φαμεν πραγματεύεσθαι τοὺς νῦν τεχνολογοῦντας.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Afirmamos que los tratadistas de hoy en día intentan ocuparse solo de esto.",
+                        en: "<strong>English</strong>: We assert that the current writers of arts of speech try to deal with this alone.",
+                        zh: "<strong>中文（繁體）</strong>: 我們斷言，當今的修辭學家只試圖處理這一點。"
+                    },
+                    verba: [
+                        { id_verbi: 'v38_1', terminus: 'ὃ', analysis_morphologicus: 'Pronombre relativo: acusativo neutro singular.', analysis_morphologicus_en: 'Relative pronoun: accusative neuter singular.', analysis_morphologicus_zh: '關係代名詞：賓格、中性、單數。', significationes: { es: 'lo cual', en: 'which', zh: '這個' } },
+                        { id_verbi: 'v38_2', terminus: 'μόνον', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'solamente', en: 'only', zh: '僅僅' } },
+                        { id_verbi: 'v38_3', terminus: 'πειρᾶσθαί', analysis_morphologicus: 'Verbo: infinitivo presente medio/pasivo de πειράομαι.', analysis_morphologicus_en: 'Verb: present middle/passive infinitive of πειράομαι.', analysis_morphologicus_zh: '動詞：現在時中間/被動語態不定式，來自 πειράομαι。', significationes: { es: 'intentar', en: 'to try', zh: '試圖' } },
+                        { id_verbi: 'v38_4', terminus: 'πραγματεύεσθαι', analysis_morphologicus: 'Verbo: infinitivo presente medio de πραγματεύομαι.', analysis_morphologicus_en: 'Verb: present middle infinitive of πραγματεύομαι.', analysis_morphologicus_zh: '動詞：現在時中間語態不定式，來自 πραγματεύομαι。', significationes: { es: 'ocuparse de', en: 'to deal with', zh: '處理' } },
+                        { id_verbi: 'v38_5', terminus: 'τοὺς', analysis_morphologicus: 'Artículo: acusativo masculino plural.', analysis_morphologicus_en: 'Article: accusative masculine plural.', analysis_morphologicus_zh: '冠詞：賓格、陽性、複數。', significationes: { es: 'a los', en: 'the', zh: '那些' } },
+                        { id_verbi: 'v38_6', terminus: 'νῦν', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'ahora', en: 'now', zh: '現在' } },
+                        { id_verbi: 'v38_7', terminus: 'τεχνολογοῦντας.', analysis_morphologicus: 'Participio: presente activo, acusativo masculino plural de τεχνολογέω.', analysis_morphologicus_en: 'Participle: present active, accusative masculine plural of τεχνολογέω.', analysis_morphologicus_zh: '分詞：現在時主動語態，賓格、陽性、複數，來自 τεχνολογέω。', significationes: { es: 'tratadistas', en: 'writers of arts', zh: '修辭學家' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o39',
+                    textus_graecus: "περὶ μὲν οὖν τούτων δηλωθήσεται καθ' ἕκαστον, ὅταν περὶ τῶν παθῶν λέγωμεν, διὰ δὲ τοῦ λόγου πιστεύουσιν, ὅταν ἀληθὲς ἢ φαινόμενον δείξωμεν ἐκ τῶν περὶ ἕκαστα πιθανῶν.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Sobre esto se aclarará cada punto cuando hablemos de las pasiones; se cree por medio del discurso cuando demostramos lo verdadero o lo aparente a partir de lo que es persuasivo en cada caso.",
+                        en: "<strong>English</strong>: Each of these points will be clarified when we speak about the passions; belief is produced through the speech when we show what is true or apparently true from the persuasive elements in each case.",
+                        zh: "<strong>中文（繁體）</strong>: 當我們討論情感時，這些要點將逐一闡明；當我們從每個案例中的說服性元素中展示出真實或看似真實的東西時，信念便通過言說產生。"
+                    },
+                    verba: [
+                        { id_verbi: 'v39_1', terminus: 'δηλωθήσεται', analysis_morphologicus: 'Verbo: 3ª pers. sing. futuro indicativo pasivo de δηλόω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. future indicative passive of δηλόω.', analysis_morphologicus_zh: '動詞：第三人稱單數未來時直陳式被動語態，來自 δηλόω。', significationes: { es: 'será aclarado', en: 'it will be clarified', zh: '將被闡明' } },
+                        { id_verbi: 'v39_2', terminus: 'καθ\'', analysis_morphologicus: 'Preposición de acusativo (κατὰ).', analysis_morphologicus_en: 'Preposition (takes accusative) (κατὰ).', analysis_morphologicus_zh: '介詞 (搭配賓格) (κατὰ)。', significationes: { es: 'en cada', en: 'in each', zh: '逐一' } },
+                        { id_verbi: 'v39_3', terminus: 'ἕκαστον,', analysis_morphologicus: 'Adjetivo: acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞：賓格、中性、單數。', significationes: { es: 'cada uno', en: 'each one', zh: '每一個' } },
+                        { id_verbi: 'v39_4', terminus: 'πιστεύουσιν,', analysis_morphologicus: 'Verbo: 3ª pers. plural presente indicativo activo de πιστεύω.', analysis_morphologicus_en: 'Verb: 3rd pers. plural present indicative active of πιστεύω.', analysis_morphologicus_zh: '動詞：第三人稱複數現在時直陳式主動語態，來自 πιστεύω。', significationes: { es: 'creen', en: 'they believe', zh: '他們相信' } },
+                        { id_verbi: 'v39_5', terminus: 'ἀληθὲς', analysis_morphologicus: 'Adjetivo: acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞：賓格、中性、單數。', significationes: { es: 'lo verdadero', en: 'the true', zh: '真實的' } },
+                        { id_verbi: 'v39_6', terminus: 'φαινόμενον', analysis_morphologicus: 'Participio: presente medio/pasivo, acusativo neutro singular de φαίνω.', analysis_morphologicus_en: 'Participle: present middle/passive, accusative neuter singular of φαίνω.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，賓格、中性、單數，來自 φαίνω。', significationes: { es: 'lo aparente', en: 'the apparent', zh: '看似真實的' } },
+                        { id_verbi: 'v39_7', terminus: 'δείξωμεν', analysis_morphologicus: 'Verbo: 1ª pers. plural aoristo subjuntivo activo de δείκνυμι.', analysis_morphologicus_en: 'Verb: 1st pers. plural aorist subjunctive active of δείκνυμι.', analysis_morphologicus_zh: '動詞：第一人稱複數不定過去時虛擬式主動語態，來自 δείκνυμι。', significationes: { es: 'demostremos', en: 'we show', zh: '我們展示' } },
+                        { id_verbi: 'v39_8', terminus: 'ἕκαστα', analysis_morphologicus: 'Adjetivo: acusativo neutro plural.', analysis_morphologicus_en: 'Adjective: accusative neuter plural.', analysis_morphologicus_zh: '形容詞：賓格、中性、複數。', significationes: { es: 'cada caso', en: 'each case', zh: '每個案例' } },
+                        { id_verbi: 'v39_9', terminus: 'πιθανῶν.', analysis_morphologicus: 'Adjetivo: genitivo neutro plural.', analysis_morphologicus_en: 'Adjective: genitive neuter plural.', analysis_morphologicus_zh: '形容詞：屬格、中性、複數。', significationes: { es: 'de lo persuasivo', en: 'of the persuasive elements', zh: '說服性元素的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o40',
+                    textus_graecus: "ἐπεὶ δ' αἱ πίστεις διὰ τούτων εἰσί, φανερὸν ὅτι ταύτας ἐστὶ λαβεῖν τοῦ συλλογίσασθαι δυναμένου καὶ τοῦ θεωρῆσαι περὶ τὰ ἤθη καὶ περὶ τὰς ἀρετὰς καὶ τρίτον [τοῦ] περὶ τὰ πάθη, τί τε ἕκαστόν ἐστιν τῶν παθῶν καὶ ποῖόν τι, καὶ ἐκ τίνων ἐγγίνεται καὶ πῶς, ὥστε συμβαίνει τὴν ῥητορικὴν οἷον παραφυές τι τῆς διαλεκτικῆς εἶναι καὶ τῆς περὶ τὰ ἤθη πραγματείας, ἣν δίκαιόν ἐστι προσαγορεύειν πολιτικήν.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Puesto que las pruebas se obtienen por estos medios, es evidente que dominarlas es propio de quien es capaz de razonar lógicamente, de estudiar los caracteres y las virtudes, y en tercer lugar, las pasiones: qué es cada una de las pasiones y de qué clase, y a partir de qué se originan y cómo; de modo que resulta que la retórica es como una rama de la dialéctica y del estudio sobre los caracteres, al que es justo llamar política.",
+                        en: "<strong>English</strong>: Since proofs are achieved through these means, it is clear that to grasp them is the function of one who can reason logically, who can analyze characters and virtues, and thirdly, passions—what each of the passions is, of what kind, and from what things it arises and how. Consequently, rhetoric is like an offshoot of dialectic and of the study of character, which it is right to call politics.",
+                        zh: "<strong>中文（繁體）</strong>: 既然證明是通過這些方式達成的，那麼很明顯，掌握它們是能夠進行邏輯推理、分析品格與德行，以及第三，分析情感——即每種情感是什麼、屬於哪種類型、由何而生以及如何產生——的人的職能。因此，修辭學就像是辯證法和品格研究的一個分支，而後者理應被稱為政治學。"
+                    },
+                    verba: [
+                        { id_verbi: 'v40_1', terminus: 'ἐπεὶ', analysis_morphologicus: 'Conjunción.', analysis_morphologicus_en: 'Conjunction.', analysis_morphologicus_zh: '連接詞。', significationes: { es: 'puesto que', en: 'since', zh: '既然' } },
+                        { id_verbi: 'v40_2', terminus: 'λαβεῖν', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de λαμβάνω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of λαμβάνω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 λαμβάνω。', significationes: { es: 'dominar, captar', en: 'to grasp, to take', zh: '掌握' } },
+                        { id_verbi: 'v40_3', terminus: 'συλλογίσασθαι', analysis_morphologicus: 'Verbo: infinitivo aoristo medio de συλλογίζομαι.', analysis_morphologicus_en: 'Verb: aorist middle infinitive of συλλογίζομαι.', analysis_morphologicus_zh: '動詞：不定過去時中間語態不定式，來自 συλλογίζομαι。', significationes: { es: 'razonar lógicamente', en: 'to reason logically', zh: '進行邏輯推理' } },
+                        { id_verbi: 'v40_4', terminus: 'δυναμένου', analysis_morphologicus: 'Participio: presente medio/pasivo, genitivo masculino singular de δύναμαι.', analysis_morphologicus_en: 'Participle: present middle/passive, genitive masculine singular of δύναμαι.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，屬格、陽性、單數，來自 δύναμαι。', significationes: { es: 'del que es capaz', en: 'of one who is able', zh: '能夠...的人' } },
+                        { id_verbi: 'v40_5', terminus: 'ἀρετὰς', analysis_morphologicus: 'Sustantivo: acusativo femenino plural.', analysis_morphologicus_en: 'Noun: accusative feminine plural.', analysis_morphologicus_zh: '名詞：賓格、陰性、複數。', significationes: { es: 'virtudes', en: 'virtues', zh: '德行' } },
+                        { id_verbi: 'v40_6', terminus: 'τρίτον', analysis_morphologicus: 'Adverbio numeral.', analysis_morphologicus_en: 'Numeral adverb.', analysis_morphologicus_zh: '數詞副詞。', significationes: { es: 'en tercer lugar', en: 'thirdly', zh: '第三' } },
+                        { id_verbi: 'v40_7', terminus: 'ποῖόν', analysis_morphologicus: 'Adjetivo interrogativo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Interrogative adjective: nominative/accusative neuter singular.', analysis_morphologicus_zh: '疑問形容詞：主格/賓格、中性、單數。', significationes: { es: 'de qué clase', en: 'of what kind', zh: '什麼樣的' } },
+                        { id_verbi: 'v40_8', terminus: 'ἐγγίνεται', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo medio/pasivo de ἐγγίγνομαι.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative middle/passive of ἐγγίγνομαι.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式中間/被動語態，來自 ἐγγίγνομαι。', significationes: { es: 'se origina, nace en', en: 'it arises in', zh: '產生於' } },
+                        { id_verbi: 'v40_9', terminus: 'συμβαίνει', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de συμβαίνω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of συμβαίνω.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 συμβαίνω。', significationes: { es: 'resulta, sucede', en: 'it results, it happens', zh: '結果是' } },
+                        { id_verbi: 'v40_10', terminus: 'παραφυές', analysis_morphologicus: 'Sustantivo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Noun: nominative/accusative neuter singular.', analysis_morphologicus_zh: '名詞：主格/賓格、中性、單數。', significationes: { es: 'rama, brote', en: 'offshoot, branch', zh: '分支' } },
+                        { id_verbi: 'v40_11', terminus: 'διαλεκτικῆς', analysis_morphologicus: 'Adjetivo sustantivado: genitivo femenino singular.', analysis_morphologicus_en: 'Substantivized adjective: genitive feminine singular.', analysis_morphologicus_zh: '形容詞名詞化：屬格、陰性、單數。', significationes: { es: 'de la dialéctica', en: 'of dialectic', zh: '辯證法的' } },
+                        { id_verbi: 'v40_12', terminus: 'πραγματείας,', analysis_morphologicus: 'Sustantivo: genitivo femenino singular.', analysis_morphologicus_en: 'Noun: genitive feminine singular.', analysis_morphologicus_zh: '名詞：屬格、陰性、單數。', significationes: { es: 'estudio, tratado', en: 'study, treatise', zh: '研究' } },
+                        { id_verbi: 'v40_13', terminus: 'ἣν', analysis_morphologicus: 'Pronombre relativo: acusativo femenino singular.', analysis_morphologicus_en: 'Relative pronoun: accusative feminine singular.', analysis_morphologicus_zh: '關係代名詞：賓格、陰性、單數。', significationes: { es: 'la cual', en: 'which', zh: '那個' } },
+                        { id_verbi: 'v40_14', terminus: 'δίκαιόν', analysis_morphologicus: 'Adjetivo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: nominative/accusative neuter singular.', analysis_morphologicus_zh: '形容詞：主格/賓格、中性、單數。', significationes: { es: 'justo', en: 'just, right', zh: '公正的' } },
+                        { id_verbi: 'v40_15', terminus: 'προσαγορεύειν', analysis_morphologicus: 'Verbo: infinitivo presente activo de προσαγορεύω.', analysis_morphologicus_en: 'Verb: present active infinitive of προσαγορεύω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 προσαγορεύω。', significationes: { es: 'llamar, denominar', en: 'to call, to address', zh: '稱之為' } },
+                        { id_verbi: 'v40_16', terminus: 'πολιτικήν.', analysis_morphologicus: 'Adjetivo: acusativo femenino singular.', analysis_morphologicus_en: 'Adjective: accusative feminine singular.', analysis_morphologicus_zh: '形容詞：賓格、陰性、單數。', significationes: { es: 'política', en: 'political (science)', zh: '政治學' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o41',
+                    textus_graecus: "διὸ καὶ ὑποδύεται ὑπὸ τὸ σχῆμα τὸ τῆς πολιτικῆς ἡ ῥητορικὴ καὶ οἱ ἀντιποιούμενοι ταύτης τὰ μὲν δι' ἀπαιδευσίαν, τὰ δὲ δι' ἀλαζονείαν, τὰ δὲ καὶ δι' ἄλλας αἰτίας ἀνθρωπικάς·",
+                    translationes: {
+                        es: "<strong>Español</strong>: Por eso la retórica se reviste con la apariencia de la política, así como quienes la reclaman para sí, en parte por falta de cultura, en parte por jactancia y también por otras causas humanas.",
+                        en: "<strong>English</strong>: This is why rhetoric assumes the guise of politics, as do those who lay claim to it, partly through lack of education, partly through boastfulness, and also through other human causes.",
+                        zh: "<strong>中文（繁體）</strong>: 因此，修辭學披上了政治學的外衣，那些自稱掌握修辭學的人也是如此，部分是出於無知，部分是出於自誇，還有部分是出於其他人類的原因。"
+                    },
+                    verba: [
+                        { id_verbi: 'v41_1', terminus: 'ὑποδύεται', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo medio de ὑποδύομαι.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative middle of ὑποδύομαι.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式中間語態，來自 ὑποδύομαι。', significationes: { es: 'se reviste, asume la apariencia', en: 'it puts on the guise of', zh: '披上...的外衣' } },
+                        { id_verbi: 'v41_2', terminus: 'σχῆμα', analysis_morphologicus: 'Sustantivo: acusativo neutro singular.', analysis_morphologicus_en: 'Noun: accusative neuter singular.', analysis_morphologicus_zh: '名詞：賓格、中性、單數。', significationes: { es: 'apariencia, forma', en: 'form, guise, appearance', zh: '外觀' } },
+                        { id_verbi: 'v41_3', terminus: 'ἀντιποιούμενοι', analysis_morphologicus: 'Participio: presente medio, nominativo masculino plural de ἀντιποιέομαι.', analysis_morphologicus_en: 'Participle: present middle, nominative masculine plural of ἀντιποιέομαι.', analysis_morphologicus_zh: '分詞：現在時中間語態，主格、陽性、複數，來自 ἀντιποιέομαι。', significationes: { es: 'los que reclaman para sí', en: 'those who lay claim to', zh: '那些自稱掌握...的人' } },
+                        { id_verbi: 'v41_4', terminus: 'ταύτης', analysis_morphologicus: 'Pronombre demostrativo: genitivo femenino singular.', analysis_morphologicus_en: 'Demonstrative pronoun: genitive feminine singular.', analysis_morphologicus_zh: '指示代名詞：屬格、陰性、單數。', significationes: { es: 'de esta', en: 'of this', zh: '這個的' } },
+                        { id_verbi: 'v41_5', terminus: 'ἀπαιδευσίαν,', analysis_morphologicus: 'Sustantivo: acusativo femenino singular.', analysis_morphologicus_en: 'Noun: accusative feminine singular.', analysis_morphologicus_zh: '名詞：賓格、陰性、單數。', significationes: { es: 'falta de cultura, ignorancia', en: 'lack of education, ignorance', zh: '無知' } },
+                        { id_verbi: 'v41_6', terminus: 'ἀλαζονείαν,', analysis_morphologicus: 'Sustantivo: acusativo femenino singular.', analysis_morphologicus_en: 'Noun: accusative feminine singular.', analysis_morphologicus_zh: '名詞：賓格、陰性、單數。', significationes: { es: 'jactancia, arrogancia', en: 'boastfulness, arrogance', zh: '自誇' } },
+                        { id_verbi: 'v41_7', terminus: 'αἰτίας', analysis_morphologicus: 'Sustantivo: acusativo femenino plural.', analysis_morphologicus_en: 'Noun: accusative feminine plural.', analysis_morphologicus_zh: '名詞：賓格、陰性、複數。', significationes: { es: 'causas', en: 'causes', zh: '原因' } },
+                        { id_verbi: 'v41_8', terminus: 'ἀνθρωπικάς·', analysis_morphologicus: 'Adjetivo: acusativo femenino plural.', analysis_morphologicus_en: 'Adjective: accusative feminine plural.', analysis_morphologicus_zh: '形容詞：賓格、陰性、複數。', significationes: { es: 'humanas', en: 'human', zh: '人類的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o42',
+                    textus_graecus: "ἔστι γὰρ μόριόν τι τῆς διαλεκτικῆς καὶ ὁμοίωμα, καθάπερ καὶ ἀρχόμενοι εἴπομεν·",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues es una parte de la dialéctica y semejante a ella, como dijimos al principio.",
+                        en: "<strong>English</strong>: For it is a certain part of dialectic and similar to it, as we said at the beginning.",
+                        zh: "<strong>中文（繁體）</strong>: 因為它是辯證法的一部分，與之相似，正如我們在開頭所說的那樣。"
+                    },
+                    verba: [
+                        { id_verbi: 'v42_1', terminus: 'μόριόν', analysis_morphologicus: 'Sustantivo: nominativo neutro singular.', analysis_morphologicus_en: 'Noun: nominative neuter singular.', analysis_morphologicus_zh: '名詞：主格、中性、單數。', significationes: { es: 'parte', en: 'part', zh: '一部分' } },
+                        { id_verbi: 'v42_2', terminus: 'τι', analysis_morphologicus: 'Pronombre indefinido: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Indefinite pronoun: nominative/accusative neuter singular.', analysis_morphologicus_zh: '不定代名詞：主格/賓格、中性、單數。', significationes: { es: 'cierta', en: 'a certain', zh: '某個' } },
+                        { id_verbi: 'v42_3', terminus: 'ὁμοίωμα,', analysis_morphologicus: 'Sustantivo: nominativo neutro singular.', analysis_morphologicus_en: 'Noun: nominative neuter singular.', analysis_morphologicus_zh: '名詞：主格、中性、單數。', significationes: { es: 'semejanza', en: 'likeness, resemblance', zh: '相似物' } },
+                        { id_verbi: 'v42_4', terminus: 'ἀρχόμενοι', analysis_morphologicus: 'Participio: presente medio, nominativo masculino plural de ἄρχομαι.', analysis_morphologicus_en: 'Participle: present middle, nominative masculine plural of ἄρχομαι.', analysis_morphologicus_zh: '分詞：現在時中間語態，主格、陽性、複數，來自 ἄρχομαι。', significationes: { es: 'al empezar', en: 'at the beginning', zh: '在開始時' } },
+                        { id_verbi: 'v42_5', terminus: 'εἴπομεν·', analysis_morphologicus: 'Verbo: 1ª pers. plural aoristo indicativo activo de λέγω.', analysis_morphologicus_en: 'Verb: 1st pers. plural aorist indicative active of λέγω.', analysis_morphologicus_zh: '動詞：第一人稱複數不定過去時直陳式主動語態，來自 λέγω。', significationes: { es: 'dijimos', en: 'we said', zh: '我們說過' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o43',
+                    textus_graecus: "περὶ οὐδενὸς γὰρ ὡρισμένου οὐδετέρα αὐτῶν ἐστιν ἐπιστήμη πῶς ἔχει, ἀλλὰ δυνάμεις τινὲς τοῦ πορίσαι λόγους.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues ninguna de las dos es una ciencia sobre cómo es un objeto determinado, sino que son ciertas facultades para procurar argumentos.",
+                        en: "<strong>English</strong>: For neither of them is a science about how any definite subject is, but they are certain faculties for providing arguments.",
+                        zh: "<strong>中文（繁體）</strong>: 因為兩者都不是關於任何特定主題如何構成的科學，而只是提供論證的某些能力。"
+                    },
+                    verba: [
+                        { id_verbi: 'v43_1', terminus: 'οὐδενὸς', analysis_morphologicus: 'Pronombre indefinido: genitivo masculino/neutro singular.', analysis_morphologicus_en: 'Indefinite pronoun: genitive masculine/neuter singular.', analysis_morphologicus_zh: '不定代名詞：屬格、陽性/中性、單數。', significationes: { es: 'de nada, de ninguno', en: 'of nothing, of no one', zh: '沒有任何' } },
+                        { id_verbi: 'v43_2', terminus: 'ὡρισμένου', analysis_morphologicus: 'Participio: perfecto pasivo, genitivo masculino/neutro singular de ὁρίζω.', analysis_morphologicus_en: 'Participle: perfect passive, genitive masculine/neuter singular of ὁρίζω.', analysis_morphologicus_zh: '分詞：完成時被動語態，屬格、陽性/中性、單數，來自 ὁρίζω。', significationes: { es: 'determinado, definido', en: 'defined, determined', zh: '限定的' } },
+                        { id_verbi: 'v43_3', terminus: 'οὐδετέρα', analysis_morphologicus: 'Adjetivo: nominativo femenino singular.', analysis_morphologicus_en: 'Adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞：主格、陰性、單數。', significationes: { es: 'ninguna de las dos', en: 'neither of the two', zh: '兩者皆非' } },
+                        { id_verbi: 'v43_4', terminus: 'αὐτῶν', analysis_morphologicus: 'Pronombre: genitivo plural.', analysis_morphologicus_en: 'Pronoun: genitive plural.', analysis_morphologicus_zh: '代名詞：屬格、複數。', significationes: { es: 'de ellas', en: 'of them', zh: '它們的' } },
+                        { id_verbi: 'v43_5', terminus: 'ἐπιστήμη', analysis_morphologicus: 'Sustantivo: nominativo femenino singular.', analysis_morphologicus_en: 'Noun: nominative feminine singular.', analysis_morphologicus_zh: '名詞：主格、陰性、單數。', significationes: { es: 'ciencia', en: 'science, knowledge', zh: '科學' } },
+                        { id_verbi: 'v43_6', terminus: 'ἔχει,', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de ἔχω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of ἔχω.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 ἔχω。', significationes: { es: 'es, está (idiomático)', en: 'is (idiomatic)', zh: '是（慣用法）' } },
+                        { id_verbi: 'v43_7', terminus: 'δυνάμεις', analysis_morphologicus: 'Sustantivo: nominativo/acusativo femenino plural.', analysis_morphologicus_en: 'Noun: nominative/accusative feminine plural.', analysis_morphologicus_zh: '名詞：主格/賓格、陰性、複數。', significationes: { es: 'facultades', en: 'faculties, powers', zh: '能力' } },
+                        { id_verbi: 'v43_8', terminus: 'τινὲς', analysis_morphologicus: 'Pronombre indefinido: nominativo femenino plural.', analysis_morphologicus_en: 'Indefinite pronoun: nominative feminine plural.', analysis_morphologicus_zh: '不定代名詞：主格、陰性、複數。', significationes: { es: 'ciertas', en: 'certain', zh: '某些' } },
+                        { id_verbi: 'v43_9', terminus: 'πορίσαι', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de πορίζω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of πορίζω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 πορίζω。', significationes: { es: 'procurar, proporcionar', en: 'to provide, to furnish', zh: '提供' } },
+                        { id_verbi: 'v43_10', terminus: 'λόγους.', analysis_morphologicus: 'Sustantivo: acusativo masculino plural.', analysis_morphologicus_en: 'Noun: accusative masculine plural.', analysis_morphologicus_zh: '名詞：賓格、陽性、複數。', significationes: { es: 'argumentos', en: 'arguments, speeches', zh: '論證' } }
                     ]
                 }
             ]
