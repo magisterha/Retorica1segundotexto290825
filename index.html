@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis Interactivo: Retórica de Aristóteles [1355b]</title>
+    
+    <style type="text/css">
+        /* --- Tailwind CSS Pre-compilado (Preflight & Utilitarios Usados) --- */
+        *,::before,::after{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::before,::after{--tw-content:''}html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;font-weight:inherit;line-height:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,[type='button'],[type='reset'],[type='submit']{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type='search']{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dl,dd,h1,h2,h3,h4,h5,h6,hr,figure,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}ol,ul,menu{list-style:none;margin:0;padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}button, [role="button"]{cursor:pointer}:disabled{cursor:default}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]{display:none}
+        .mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-10{margin-bottom:2.5rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}
+        .block{display:block}.h-screen{height:100vh}.w-80{width:20rem}
+        .overflow-y-auto{overflow-y:auto}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}
+        .border-b-2{border-bottom-width:2px}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity))}
+        .bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity))}
+        .bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity))}
+        .bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity))}
+        .p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.pb-5{padding-bottom:1.25rem}
+        .text-center{text-align:center}.text-justify{text-align:justify}
+        .text-2xl{font-size:1.5rem;line-height:2rem}.text-5xl{font-size:3rem;line-height:1}
+        .text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}
+        .font-bold{font-weight:700}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}
+        .text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity))}
+        .text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity))}
+        .text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity))}
+        .text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity))}
+        .shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}
+        .transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;-webkit-backdrop-filter:backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+        .space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}
+        .space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}
+        @media (min-width:1024px){.lg\:p-12{padding:3rem}}
+
+        /* --- Estilos Personalizados --- */
+        body{background-color:#f3f0e9;font-family:'Helvetica Neue',Arial,sans-serif;color:#4a4a4a}
+        .textum-classicum{font-family:'Georgia','Times New Roman',serif}
+        .verbum{cursor:pointer;transition:background-color .2s ease-in-out, box-shadow .2s ease-in-out; border-radius: 0.25rem; padding: 0 0.1rem;}
+        .verbum:hover{background-color:#ede6d6}
+        .activus{background-color:#cbbca7!important;font-weight:700}
+        
+        /* --- ESTILOS PARA EL SELECTOR DE IDIOMA --- */
+        #language-switcher { display: flex; gap: 0.5rem; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; }
+        .lang-btn { flex-grow: 1; padding: 0.5rem; border: 1px solid #d6d3d1; background-color: #f5f5f4; color: #57534e; border-radius: 0.375rem; cursor: pointer; font-weight: 600; transition: background-color 0.2s, color 0.2s; font-size: 0.875rem;}
+        .lang-btn:hover { background-color: #e7e5e4; }
+        .lang-btn.active-lang { background-color: #4a4a4a; color: #ffffff; border-color: #4a4a4a; }
+        
+        /* --- LAYOUT RESPONSIVO (Móvil Primero) --- */
+        .main-layout { padding: 1rem; padding-bottom: calc(45vh + 2rem); }
+        #marginalia-sinistra { position: fixed; bottom: 0; left: 0; right: 0; width: 100%; height: 45vh; z-index: 50; border-top: 2px solid #d6d3d1; box-shadow: 0 -4px 10px rgba(0,0,0,0.1); transform: translateY(0); transition: transform 0.3s ease-in-out; }
+        
+        /* --- LAYOUT PARA ORDENADOR --- */
+        @media (min-width: 1024px) {
+            .main-layout {
+                display: grid;
+                grid-template-columns: 2fr 1fr;
+                gap: 2rem;
+                padding: 2rem;
+            }
+            #marginalia-sinistra {
+                position: sticky;
+                top: 2rem;
+                bottom: auto;
+                left: auto;
+                right: auto;
+                height: calc(100vh - 4rem);
+                width: auto;
+                border-top: none;
+                box-shadow: var(--tw-shadow-xl);
+            }
+        }
+    </style>
+</head>
+<body class="bg-stone-100">
+
+    <div class="main-layout">
+        <main>
+            <header class="text-center mb-10 border-b-2 border-stone-300 pb-5">
+                <h1 id="main-title" class="text-5xl textum-classicum text-gray-800"></h1>
+                <h2 id="subtitle" class="text-2xl text-gray-600 mt-2"></h2>
+            </header>
+            
+            <div id="paragrafus-contentus" class="textum-classicum text-xl leading-relaxed text-justify bg-white p-8 lg:p-12 rounded-lg shadow-lg"></div>
+            
+            <footer class="text-center mt-6 text-sm text-gray-500">
+                <p id="footer-text"></p>
+            </footer>
+        </main>
+
+        <aside id="marginalia-sinistra" class="bg-white p-6 rounded-t-lg lg:rounded-lg overflow-y-auto">
+            <div id="language-switcher" class="mb-4">
+                <button data-lang="en" class="lang-btn">English</button>
+                <button data-lang="es" class="lang-btn active-lang">Español</button>
+                <button data-lang="zh" class="lang-btn">中文 (繁體)</button>
+            </div>
+            <div id="marginalia-contentus"></div>
+        </aside>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const titulus_graecus = "Ἀριστοτέλους Ρητορική [1355b]";
+        const titulus_latinus = {
+            en: "Aristotle's Rhetoric",
+            es: "Retórica de Aristóteles",
+            zh: "亞里斯多德《修辭學》"
+        };
+
+        const paragrafus = {
+            id: 2,
+            orationes: [
+                {
+                    id_orationis: 'o17',
+                    textus_graecus: "περὶ δὲ αὐτῆς ἤδη τῆς μεθόδου πειρώμεθα λέγειν, πῶς τε καὶ ἐκ τίνων δυνησόμεθα τυγχάνειν τῶν προκειμένων.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Intentemos ahora hablar sobre el método en sí: cómo y a partir de qué elementos podremos alcanzar los fines propuestos.",
+                        en: "<strong>English</strong>: Let us now try to speak about the method itself: how and from what elements we will be able to achieve the proposed goals.",
+                        zh: "<strong>中文（繁體）</strong>: 現在讓我們試著談談方法本身：我們如何以及憑藉什麼才能夠達到預定的目標。"
+                    },
+                    verba: [
+                        { id_verbi: 'v17_1', terminus: 'περὶ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'sobre, acerca de', en: 'about, concerning', zh: '關於' } },
+                        { id_verbi: 'v17_2', terminus: 'δὲ', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'y, pero', en: 'and, but', zh: '而' } },
+                        { id_verbi: 'v17_3', terminus: 'αὐτῆς', analysis_morphologicus: 'Pronombre: genitivo femenino singular.', analysis_morphologicus_en: 'Pronoun: genitive feminine singular.', analysis_morphologicus_zh: '代名詞：屬格、陰性、單數。', significationes: { es: 'ella misma, sí', en: 'itself', zh: '它自己' } },
+                        { id_verbi: 'v17_4', terminus: 'ἤδη', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'ya, ahora', en: 'now, already', zh: '現在' } },
+                        { id_verbi: 'v17_5', terminus: 'τῆς', analysis_morphologicus: 'Artículo: genitivo femenino singular.', analysis_morphologicus_en: 'Article: genitive feminine singular.', analysis_morphologicus_zh: '冠詞：屬格、陰性、單數。', significationes: { es: 'del', en: 'of the', zh: '的' } },
+                        { id_verbi: 'v17_6', terminus: 'μεθόδου', analysis_morphologicus: 'Sustantivo: genitivo femenino singular.', analysis_morphologicus_en: 'Noun: genitive feminine singular.', analysis_morphologicus_zh: '名詞：屬格、陰性、單數。', significationes: { es: 'método', en: 'method', zh: '方法' } },
+                        { id_verbi: 'v17_7', terminus: 'πειρώμεθα', analysis_morphologicus: 'Verbo: 1ª pers. plural presente subjuntivo medio/pasivo de πειράομαι.', analysis_morphologicus_en: 'Verb: 1st pers. plural present subjunctive middle/passive of πειράομαι.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時虛擬式中間/被動語態，來自 πειράομαι。', significationes: { es: 'intentemos', en: 'let us try', zh: '讓我們試試' } },
+                        { id_verbi: 'v17_8', terminus: 'λέγειν,', analysis_morphologicus: 'Verbo: infinitivo presente activo de λέγω.', analysis_morphologicus_en: 'Verb: present active infinitive of λέγω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 λέγω。', significationes: { es: 'hablar', en: 'to speak', zh: '說' } },
+                        { id_verbi: 'v17_9', terminus: 'πῶς', analysis_morphologicus: 'Adverbio interrogativo.', analysis_morphologicus_en: 'Interrogative adverb.', analysis_morphologicus_zh: '疑問副詞。', significationes: { es: 'cómo', en: 'how', zh: '如何' } },
+                        { id_verbi: 'v17_10', terminus: 'τε', analysis_morphologicus: 'Partícula enclítica.', analysis_morphologicus_en: 'Enclitic particle.', analysis_morphologicus_zh: '後接語氣詞。', significationes: { es: 'y (correlativo)', en: 'and (correlative)', zh: '和' } },
+                        { id_verbi: 'v17_11', terminus: 'καὶ', analysis_morphologicus: 'Conjunción.', analysis_morphologicus_en: 'Conjunction.', analysis_morphologicus_zh: '連接詞。', significationes: { es: 'y, también', en: 'and, also', zh: '和，也' } },
+                        { id_verbi: 'v17_12', terminus: 'ἐκ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'de, a partir de', en: 'from, out of', zh: '從' } },
+                        { id_verbi: 'v17_13', terminus: 'τίνων', analysis_morphologicus: 'Pronombre interrogativo: genitivo plural.', analysis_morphologicus_en: 'Interrogative pronoun: genitive plural.', analysis_morphologicus_zh: '疑問代名詞：屬格、複數。', significationes: { es: 'de qué cosas', en: 'from what things', zh: '從什麼' } },
+                        { id_verbi: 'v17_14', terminus: 'δυνησόμεθα', analysis_morphologicus: 'Verbo: 1ª pers. plural futuro indicativo medio de δύναμαι.', analysis_morphologicus_en: 'Verb: 1st pers. plural future indicative middle of δύναμαι.', analysis_morphologicus_zh: '動詞：第一人稱複數未來時直陳式中間語態，來自 δύναμαι。', significationes: { es: 'podremos', en: 'we will be able', zh: '我們將能夠' } },
+                        { id_verbi: 'v17_15', terminus: 'τυγχάνειν', analysis_morphologicus: 'Verbo: infinitivo presente activo de τυγχάνω.', analysis_morphologicus_en: 'Verb: present active infinitive of τυγχάνω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 τυγχάνω。', significationes: { es: 'alcanzar, obtener', en: 'to hit, to obtain', zh: '達到' } },
+                        { id_verbi: 'v17_16', terminus: 'τῶν', analysis_morphologicus: 'Artículo: genitivo plural.', analysis_morphologicus_en: 'Article: genitive plural.', analysis_morphologicus_zh: '冠詞：屬格、複數。', significationes: { es: 'de los', en: 'of the', zh: '的' } },
+                        { id_verbi: 'v17_17', terminus: 'προκειμένων.', analysis_morphologicus: 'Participio: presente medio/pasivo, genitivo neutro plural de πρόκειμαι.', analysis_morphologicus_en: 'Participle: present middle/passive, genitive neuter plural of πρόκειμαι.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，屬格、中性、複數，來自 πρόκειμαι。', significationes: { es: 'propuestos, establecidos', en: 'set forth, proposed', zh: '預定的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o18',
+                    textus_graecus: "πάλιν οὖν οἷον ἐξ ὑπαρχῆς ὁρισάμενοι αὐτὴν τίς ἐστι, λέγωμεν τὰ λοιπά.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Así pues, como si empezáramos de nuevo, tras definir qué es, digamos lo demás.",
+                        en: "<strong>English</strong>: Therefore, as if from a new beginning, having defined what it is, let us speak of what remains.",
+                        zh: "<strong>中文（繁體）</strong>: 因此，讓我們重新開始，在定義了它是什麼之後，再討論其餘的部分。"
+                    },
+                    verba: [
+                        { id_verbi: 'v18_1', terminus: 'πάλιν', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'de nuevo', en: 'again', zh: '再次' } },
+                        { id_verbi: 'v18_2', terminus: 'οὖν', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'así pues', en: 'therefore, then', zh: '那麼' } },
+                        { id_verbi: 'v18_3', terminus: 'οἷον', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'como, por así decir', en: 'as it were, so to speak', zh: '彷彿' } },
+                        { id_verbi: 'v18_4', terminus: 'ἐξ', analysis_morphologicus: 'Preposición de genitivo.', analysis_morphologicus_en: 'Preposition (takes genitive).', analysis_morphologicus_zh: '介詞 (搭配屬格)。', significationes: { es: 'de, desde', en: 'from, out of', zh: '從' } },
+                        { id_verbi: 'v18_5', terminus: 'ὑπαρχῆς', analysis_morphologicus: 'Sustantivo: genitivo femenino singular (en frase adverbial).', analysis_morphologicus_en: 'Noun: genitive feminine singular (in adverbial phrase).', analysis_morphologicus_zh: '名詞：屬格、陰性、單數 (用於副詞片語)。', significationes: { es: 'de un principio, de nuevo', en: 'from the beginning', zh: '從頭開始' } },
+                        { id_verbi: 'v18_6', terminus: 'ὁρισάμενοι', analysis_morphologicus: 'Participio: aoristo medio, nominativo masculino plural de ὁρίζω.', analysis_morphologicus_en: 'Participle: aorist middle, nominative masculine plural of ὁρίζω.', analysis_morphologicus_zh: '分詞：不定過去時中間語態，主格、陽性、複數，來自 ὁρίζω。', significationes: { es: 'habiendo definido', en: 'having defined', zh: '在定義了之後' } },
+                        { id_verbi: 'v18_7', terminus: 'αὐτὴν', analysis_morphologicus: 'Pronombre: acusativo femenino singular.', analysis_morphologicus_en: 'Pronoun: accusative feminine singular.', analysis_morphologicus_zh: '代名詞：賓格、陰性、單數。', significationes: { es: 'la, a ella', en: 'it, her', zh: '它' } },
+                        { id_verbi: 'v18_8', terminus: 'τίς', analysis_morphologicus: 'Pronombre interrogativo: nominativo masculino/femenino singular.', analysis_morphologicus_en: 'Interrogative pronoun: nominative masculine/feminine singular.', analysis_morphologicus_zh: '疑問代名詞：主格、陽性/陰性、單數。', significationes: { es: 'qué, quién', en: 'what, who', zh: '什麼' } },
+                        { id_verbi: 'v18_9', terminus: 'ἐστι,', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de εἰμί.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of εἰμί.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 εἰμί。', significationes: { es: 'es', en: 'is', zh: '是' } },
+                        { id_verbi: 'v18_10', terminus: 'λέγωμεν', analysis_morphologicus: 'Verbo: 1ª pers. plural presente subjuntivo activo de λέγω.', analysis_morphologicus_en: 'Verb: 1st pers. plural present subjunctive active of λέγω.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時虛擬式主動語態，來自 λέγω。', significationes: { es: 'digamos', en: 'let us say', zh: '讓我們說' } },
+                        { id_verbi: 'v18_11', terminus: 'τὰ', analysis_morphologicus: 'Artículo: acusativo neutro plural.', analysis_morphologicus_en: 'Article: accusative neuter plural.', analysis_morphologicus_zh: '冠詞：賓格、中性、複數。', significationes: { es: 'las (cosas)', en: 'the (things)', zh: '那些' } },
+                        { id_verbi: 'v18_12', terminus: 'λοιπά.', analysis_morphologicus: 'Adjetivo: acusativo neutro plural.', analysis_morphologicus_en: 'Adjective: accusative neuter plural.', analysis_morphologicus_zh: '形容詞：賓格、中性、複數。', significationes: { es: 'restantes', en: 'remaining', zh: '其餘的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o19',
+                    textus_graecus: "Ἔστω δὴ ἡ ῥητορικὴ δύναμις περὶ ἕκαστον τοῦ θεωρῆσαι τὸ ἐνδεχόμενον πιθανόν.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Sea, pues, la retórica la facultad de considerar en cada caso lo que puede ser persuasivo.",
+                        en: "<strong>English</strong>: Let rhetoric be the faculty of observing in any given case the available means of persuasion.",
+                        zh: "<strong>中文（繁體）</strong>: 就讓修辭學是這樣一種能力：在任何特定情況下，都能察見其中可行的說服方式。"
+                    },
+                    verba: [
+                        { id_verbi: 'v19_1', terminus: 'Ἔστω', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente imperativo activo de εἰμί.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present imperative active of εἰμί.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時命令式主動語態，來自 εἰμί。', significationes: { es: 'sea', en: 'let it be', zh: '讓它是' } },
+                        { id_verbi: 'v19_2', terminus: 'δὴ', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'pues, ciertamente', en: 'then, indeed', zh: '那麼' } },
+                        { id_verbi: 'v19_3', terminus: 'ἡ', analysis_morphologicus: 'Artículo: nominativo femenino singular.', analysis_morphologicus_en: 'Article: nominative feminine singular.', analysis_morphologicus_zh: '冠詞：主格、陰性、單數。', significationes: { es: 'la', en: 'the', zh: '這' } },
+                        { id_verbi: 'v19_4', terminus: 'ῥητορικὴ', analysis_morphologicus: 'Adjetivo sustantivado: nominativo femenino singular.', analysis_morphologicus_en: 'Substantivized adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞名詞化：主格、陰性、單數。', significationes: { es: 'retórica', en: 'rhetoric', zh: '修辭學' } },
+                        { id_verbi: 'v19_5', terminus: 'δύναμις', analysis_morphologicus: 'Sustantivo: nominativo femenino singular.', analysis_morphologicus_en: 'Noun: nominative feminine singular.', analysis_morphologicus_zh: '名詞：主格、陰性、單數。', significationes: { es: 'facultad, capacidad', en: 'faculty, power, ability', zh: '能力' } },
+                        { id_verbi: 'v19_6', terminus: 'περὶ', analysis_morphologicus: 'Preposición de acusativo.', analysis_morphologicus_en: 'Preposition (takes accusative).', analysis_morphologicus_zh: '介詞 (搭配賓格)。', significationes: { es: 'en, sobre', en: 'in, about', zh: '關於' } },
+                        { id_verbi: 'v19_7', terminus: 'ἕκαστον', analysis_morphologicus: 'Adjetivo: acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞：賓格、中性、單數。', significationes: { es: 'cada cosa', en: 'each thing', zh: '每一個' } },
+                        { id_verbi: 'v19_8', terminus: 'τοῦ', analysis_morphologicus: 'Artículo: genitivo masculino/neutro singular.', analysis_morphologicus_en: 'Article: genitive masculine/neuter singular.', analysis_morphologicus_zh: '冠詞：屬格、陽性/中性、單數。', significationes: { es: 'de', en: 'of the', zh: '的' } },
+                        { id_verbi: 'v19_9', terminus: 'θεωρῆσαι', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de θεωρέω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of θεωρέω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 θεωρέω。', significationes: { es: 'considerar, observar', en: 'to observe, to consider', zh: '察見' } },
+                        { id_verbi: 'v19_10', terminus: 'τὸ', analysis_morphologicus: 'Artículo: acusativo neutro singular.', analysis_morphologicus_en: 'Article: accusative neuter singular.', analysis_morphologicus_zh: '冠詞：賓格、中性、單數。', significationes: { es: 'lo', en: 'the', zh: '那個' } },
+                        { id_verbi: 'v19_11', terminus: 'ἐνδεχόμενον', analysis_morphologicus: 'Participio: presente medio/pasivo, acusativo neutro singular de ἐνδέχομαι.', analysis_morphologicus_en: 'Participle: present middle/passive, accusative neuter singular of ἐνδέχομαι.', analysis_morphologicus_zh: '分詞：現在時中間/被動語態，賓格、中性、單數，來自 ἐνδέχομαι。', significationes: { es: 'posible, admisible', en: 'possible, available', zh: '可行的' } },
+                        { id_verbi: 'v19_12', terminus: 'πιθανόν.', analysis_morphologicus: 'Adjetivo: acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞：賓格、中性、單數。', significationes: { es: 'persuasivo', en: 'persuasive', zh: '說服性的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o20',
+                    textus_graecus: "τοῦτο γὰρ οὐδεμιᾶς ἑτέρας ἐστὶ τέχνης ἔργον·",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues esta no es la función de ningún otro arte.",
+                        en: "<strong>English</strong>: For this is not the function of any other art.",
+                        zh: "<strong>中文（繁體）</strong>: 因為這不是任何其他藝術的功能。"
+                    },
+                    verba: [
+                        { id_verbi: 'v20_1', terminus: 'τοῦτο', analysis_morphologicus: 'Pronombre demostrativo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Demonstrative pronoun: nominative/accusative neuter singular.', analysis_morphologicus_zh: '指示代名詞：主格/賓格、中性、單數。', significationes: { es: 'esto', en: 'this', zh: '這個' } },
+                        { id_verbi: 'v20_2', terminus: 'γὰρ', analysis_morphologicus: 'Conjunción postpositiva.', analysis_morphologicus_en: 'Postpositive conjunction.', analysis_morphologicus_zh: '後置連接詞。', significationes: { es: 'pues', en: 'for', zh: '因為' } },
+                        { id_verbi: 'v20_3', terminus: 'οὐδεμιᾶς', analysis_morphologicus: 'Adjetivo: genitivo femenino singular de οὐδείς.', analysis_morphologicus_en: 'Adjective: genitive feminine singular of οὐδείς.', analysis_morphologicus_zh: '形容詞：屬格、陰性、單數，來自 οὐδείς。', significationes: { es: 'de ninguna', en: 'of no', zh: '沒有一個' } },
+                        { id_verbi: 'v20_4', terminus: 'ἑτέρας', analysis_morphologicus: 'Adjetivo: genitivo femenino singular.', analysis_morphologicus_en: 'Adjective: genitive feminine singular.', analysis_morphologicus_zh: '形容詞：屬格、陰性、單數。', significationes: { es: 'otro', en: 'other, another', zh: '其他的' } },
+                        { id_verbi: 'v20_5', terminus: 'ἐστὶ', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de εἰμί.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of εἰμί.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 εἰμί。', significationes: { es: 'es', en: 'is', zh: '是' } },
+                        { id_verbi: 'v20_6', terminus: 'τέχνης', analysis_morphologicus: 'Sustantivo: genitivo femenino singular.', analysis_morphologicus_en: 'Noun: genitive feminine singular.', analysis_morphologicus_zh: '名詞：屬格、陰性、單數。', significationes: { es: 'arte', en: 'art', zh: '藝術' } },
+                        { id_verbi: 'v20_7', terminus: 'ἔργον·', analysis_morphologicus: 'Sustantivo: nominativo neutro singular.', analysis_morphologicus_en: 'Noun: nominative neuter singular.', analysis_morphologicus_zh: '名詞：主格、中性、單數。', significationes: { es: 'función, obra', en: 'function, work', zh: '功能' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o21',
+                    textus_graecus: "τῶν γὰρ ἄλλων ἑκάστη περὶ τὸ αὑτῇ ὑποκείμενόν ἐστιν διδασκαλικὴ καὶ πειστική, οἷον ἰατρικὴ περὶ ὑγιεινῶν καὶ νοσερῶν, καὶ γεωμετρία περὶ τὰ συμβεβηκότα πάθη τοῖς μεγέθεσι, καὶ ἀριθμητικὴ περὶ ἀριθμῶν, ὁμοίως δὲ καὶ αἱ λοιπαὶ τῶν τεχνῶν καὶ ἐπιστημῶν·",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pues cada una de las demás artes es instructiva y persuasiva sobre su propia materia; por ejemplo, la medicina sobre lo saludable y lo nocivo, la geometría sobre las propiedades de las magnitudes, la aritmética sobre los números, y del mismo modo las demás artes y ciencias.",
+                        en: "<strong>English</strong>: For each of the other arts is instructive and persuasive about its own subject matter; for instance, medicine about the healthy and the diseased, geometry about the properties of magnitudes, arithmetic about numbers, and similarly the other arts and sciences.",
+                        zh: "<strong>中文（繁體）</strong>: 因為其他每門藝術都只對其自身的特定主題具有教導和說服力；例如，醫學關乎健康與疾病，幾何學關乎量的大小屬性，算術關乎數字，其他藝術和科學也是如此。"
+                    },
+                    verba: [
+                        { id_verbi: 'v21_1', terminus: 'τῶν', analysis_morphologicus: 'Artículo: genitivo plural.', analysis_morphologicus_en: 'Article: genitive plural.', analysis_morphologicus_zh: '冠詞：屬格、複數。', significationes: { es: 'de las', en: 'of the', zh: '的' } },
+                        { id_verbi: 'v21_2', terminus: 'ἄλλων', analysis_morphologicus: 'Adjetivo: genitivo plural.', analysis_morphologicus_en: 'Adjective: genitive plural.', analysis_morphologicus_zh: '形容詞：屬格、複數。', significationes: { es: 'otras', en: 'other', zh: '其他的' } },
+                        { id_verbi: 'v21_3', terminus: 'ἑκάστη', analysis_morphologicus: 'Adjetivo/Pronombre: nominativo femenino singular.', analysis_morphologicus_en: 'Adjective/Pronoun: nominative feminine singular.', analysis_morphologicus_zh: '形容詞/代名詞：主格、陰性、單數。', significationes: { es: 'cada una', en: 'each one', zh: '每一個' } },
+                        { id_verbi: 'v21_4', terminus: 'τὸ', analysis_morphologicus: 'Artículo: acusativo neutro singular.', analysis_morphologicus_en: 'Article: accusative neuter singular.', analysis_morphologicus_zh: '冠詞：賓格、中性、單數。', significationes: { es: 'el', en: 'the', zh: '那個' } },
+                        { id_verbi: 'v21_5', terminus: 'αὑτῇ', analysis_morphologicus: 'Pronombre reflexivo: dativo femenino singular.', analysis_morphologicus_en: 'Reflexive pronoun: dative feminine singular.', analysis_morphologicus_zh: '反身代名詞：與格、陰性、單數。', significationes: { es: 'a sí misma', en: 'to itself', zh: '它自己' } },
+                        { id_verbi: 'v21_6', terminus: 'ὑποκείμενόν', analysis_morphologicus: 'Participio sustantivado: acusativo neutro singular.', analysis_morphologicus_en: 'Substantivized participle: accusative neuter singular.', analysis_morphologicus_zh: '分詞名詞化：賓格、中性、單數。', significationes: { es: 'materia, sujeto', en: 'subject matter', zh: '主題' } },
+                        { id_verbi: 'v21_7', terminus: 'διδασκαλικὴ', analysis_morphologicus: 'Adjetivo: nominativo femenino singular.', analysis_morphologicus_en: 'Adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞：主格、陰性、單數。', significationes: { es: 'instructiva', en: 'instructive, teaching', zh: '教導性的' } },
+                        { id_verbi: 'v21_8', terminus: 'πειστική,', analysis_morphologicus: 'Adjetivo: nominativo femenino singular.', analysis_morphologicus_en: 'Adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞：主格、陰性、單數。', significationes: { es: 'persuasiva', en: 'persuasive', zh: '說服性的' } },
+                        { id_verbi: 'v21_9', terminus: 'ἰατρικὴ', analysis_morphologicus: 'Adjetivo sustantivado: nominativo femenino singular.', analysis_morphologicus_en: 'Substantivized adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞名詞化：主格、陰性、單數。', significationes: { es: 'medicina', en: 'medicine', zh: '醫學' } },
+                        { id_verbi: 'v21_10', terminus: 'ὑγιειнῶν', analysis_morphologicus: 'Adjetivo: genitivo neutro plural.', analysis_morphologicus_en: 'Adjective: genitive neuter plural.', analysis_morphologicus_zh: '形容詞：屬格、中性、複數。', significationes: { es: 'saludable', en: 'healthy things', zh: '健康之事' } },
+                        { id_verbi: 'v21_11', terminus: 'νοσερῶν,', analysis_morphologicus: 'Adjetivo: genitivo neutro plural.', analysis_morphologicus_en: 'Adjective: genitive neuter plural.', analysis_morphologicus_zh: '形容詞：屬格、中性、複數。', significationes: { es: 'nocivo, enfermizo', en: 'diseased things', zh: '致病之事' } },
+                        { id_verbi: 'v21_12', terminus: 'γεωμετρία', analysis_morphologicus: 'Sustantivo: nominativo femenino singular.', analysis_morphologicus_en: 'Noun: nominative feminine singular.', analysis_morphologicus_zh: '名詞：主格、陰性、單數。', significationes: { es: 'geometría', en: 'geometry', zh: '幾何學' } },
+                        { id_verbi: 'v21_13', terminus: 'τὰ', analysis_morphologicus: 'Artículo: acusativo neutro plural.', analysis_morphologicus_en: 'Article: accusative neuter plural.', analysis_morphologicus_zh: '冠詞：賓格、中性、複數。', significationes: { es: 'las', en: 'the', zh: '那些' } },
+                        { id_verbi: 'v21_14', terminus: 'συμβεβηκότα', analysis_morphologicus: 'Participio sustantivado: acusativo neutro plural de συμβαίνω.', analysis_morphologicus_en: 'Substantivized participle: accusative neuter plural of συμβαίνω.', analysis_morphologicus_zh: '分詞名詞化：賓格、中性、複數，來自 συμβαίνω。', significationes: { es: 'propiedades, atributos', en: 'properties, attributes', zh: '屬性' } },
+                        { id_verbi: 'v21_15', terminus: 'πάθη', analysis_morphologicus: 'Sustantivo: acusativo neutro plural.', analysis_morphologicus_en: 'Noun: accusative neuter plural.', analysis_morphologicus_zh: '名詞：賓格、中性、複數。', significationes: { es: 'propiedades, afecciones', en: 'properties, affections', zh: '屬性' } },
+                        { id_verbi: 'v21_16', terminus: 'τοῖς', analysis_morphologicus: 'Artículo: dativo plural.', analysis_morphologicus_en: 'Article: dative plural.', analysis_morphologicus_zh: '冠詞：與格、複數。', significationes: { es: 'a las', en: 'to the', zh: '給那些' } },
+                        { id_verbi: 'v21_17', terminus: 'μεγέθεσι,', analysis_morphologicus: 'Sustantivo: dativo neutro plural.', analysis_morphologicus_en: 'Noun: dative neuter plural.', analysis_morphologicus_zh: '名詞：與格、中性、複數。', significationes: { es: 'magnitudes', en: 'magnitudes', zh: '量' } },
+                        { id_verbi: 'v21_18', terminus: 'ἀριθμητικὴ', analysis_morphologicus: 'Adjetivo sustantivado: nominativo femenino singular.', analysis_morphologicus_en: 'Substantivized adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞名詞化：主格、陰性、單數。', significationes: { es: 'aritmética', en: 'arithmetic', zh: '算術' } },
+                        { id_verbi: 'v21_19', terminus: 'ἀριθμῶν,', analysis_morphologicus: 'Sustantivo: genitivo masculino plural.', analysis_morphologicus_en: 'Noun: genitive masculine plural.', analysis_morphologicus_zh: '名詞：屬格、陽性、複數。', significationes: { es: 'números', en: 'numbers', zh: '數字' } },
+                        { id_verbi: 'v21_20', terminus: 'ὁμοίως', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'igualmente', en: 'similarly', zh: '同樣地' } },
+                        { id_verbi: 'v21_21', terminus: 'αἱ', analysis_morphologicus: 'Artículo: nominativo femenino plural.', analysis_morphologicus_en: 'Article: nominative feminine plural.', analysis_morphologicus_zh: '冠詞：主格、陰性、複數。', significationes: { es: 'las', en: 'the', zh: '那些' } },
+                        { id_verbi: 'v21_22', terminus: 'λοιπαὶ', analysis_morphologicus: 'Adjetivo: nominativo femenino plural.', analysis_morphologicus_en: 'Adjective: nominative feminine plural.', analysis_morphologicus_zh: '形容詞：主格、陰性、複數。', significationes: { es: 'restantes', en: 'remaining', zh: '其餘的' } },
+                        { id_verbi: 'v21_23', terminus: 'τεχνῶν', analysis_morphologicus: 'Sustantivo: genitivo femenino plural.', analysis_morphologicus_en: 'Noun: genitive feminine plural.', analysis_morphologicus_zh: '名詞：屬格、陰性、複數。', significationes: { es: 'artes', en: 'arts', zh: '藝術' } },
+                        { id_verbi: 'v21_24', terminus: 'ἐπιστημῶν·', analysis_morphologicus: 'Sustantivo: genitivo femenino plural.', analysis_morphologicus_en: 'Noun: genitive feminine plural.', analysis_morphologicus_zh: '名詞：屬格、陰性、複數。', significationes: { es: 'ciencias', en: 'sciences, knowledge', zh: '科學' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o22',
+                    textus_graecus: "ἡ δὲ ῥητορικὴ περὶ τοῦ δοθέντος ὡς εἰπεῖν δοκεῖ δύνασθαι θεωρεῖν τὸ πιθανόν, διὸ καί φαμεν αὐτὴν οὐ περί τι γένος ἴδιον ἀφωρισμένον ἔχειν τὸ τεχνικόν.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Pero la retórica parece ser capaz de considerar lo persuasivo, por así decirlo, sobre cualquier tema dado; por eso afirmamos que su arte no se aplica a un género propio y determinado.",
+                        en: "<strong>English</strong>: But rhetoric seems to be able to observe the persuasive, so to speak, on any given subject; for which reason we also say that its art is not concerned with any particular, defined class of subjects.",
+                        zh: "<strong>中文（繁體）</strong>: 但修辭學似乎能夠，可以說，在任何給定的主題上察見其說服之道；因此我們也說，它的藝術性並非局限於任何特定的種類。"
+                    },
+                    verba: [
+                        { id_verbi: 'v22_1', terminus: 'ἡ', analysis_morphologicus: 'Artículo: nominativo femenino singular.', analysis_morphologicus_en: 'Article: nominative feminine singular.', analysis_morphologicus_zh: '冠詞：主格、陰性、單數。', significationes: { es: 'la', en: 'the', zh: '這' } },
+                        { id_verbi: 'v22_2', terminus: 'ῥητορικὴ', analysis_morphologicus: 'Adjetivo sustantivado: nominativo femenino singular.', analysis_morphologicus_en: 'Substantivized adjective: nominative feminine singular.', analysis_morphologicus_zh: '形容詞名詞化：主格、陰性、單數。', significationes: { es: 'retórica', en: 'rhetoric', zh: '修辭學' } },
+                        { id_verbi: 'v22_3', terminus: 'δοθέντος', analysis_morphologicus: 'Participio: aoristo pasivo, genitivo neutro singular de δίδωμι.', analysis_morphologicus_en: 'Participle: aorist passive, genitive neuter singular of δίδωμι.', analysis_morphologicus_zh: '分詞：不定過去時被動語態，屬格、中性、單數，來自 δίδωμι。', significationes: { es: 'dado, propuesto', en: 'given', zh: '給定的' } },
+                        { id_verbi: 'v22_4', terminus: 'ὡς', analysis_morphologicus: 'Adverbio.', analysis_morphologicus_en: 'Adverb.', analysis_morphologicus_zh: '副詞。', significationes: { es: 'como', en: 'as, so to', zh: '可以說' } },
+                        { id_verbi: 'v22_5', terminus: 'εἰπεῖν', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de λέγω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of λέγω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 λέγω。', significationes: { es: 'decir', en: 'speak', zh: '說' } },
+                        { id_verbi: 'v22_6', terminus: 'δοκεῖ', analysis_morphologicus: 'Verbo: 3ª pers. sing. presente indicativo activo de δοκέω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. present indicative active of δοκέω.', analysis_morphologicus_zh: '動詞：第三人稱單數現在時直陳式主動語態，來自 δοκέω。', significationes: { es: 'parece', en: 'it seems', zh: '似乎' } },
+                        { id_verbi: 'v22_7', terminus: 'δύνασθαι', analysis_morphologicus: 'Verbo: infinitivo presente medio/pasivo de δύναμαι.', analysis_morphologicus_en: 'Verb: present middle/passive infinitive of δύναμαι.', analysis_morphologicus_zh: '動詞：現在時中間/被動語態不定式，來自 δύναμαι。', significationes: { es: 'ser capaz', en: 'to be able', zh: '能夠' } },
+                        { id_verbi: 'v22_8', terminus: 'θεωρεῖν', analysis_morphologicus: 'Verbo: infinitivo presente activo de θεωρέω.', analysis_morphologicus_en: 'Verb: present active infinitive of θεωρέω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 θεωρέω。', significationes: { es: 'considerar', en: 'to consider', zh: '察見' } },
+                        { id_verbi: 'v22_9', terminus: 'πιθανόν,', analysis_morphologicus: 'Adjetivo: acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞：賓格、中性、單數。', significationes: { es: 'persuasivo', en: 'persuasive', zh: '說服性的' } },
+                        { id_verbi: 'v22_10', terminus: 'διὸ', analysis_morphologicus: 'Adverbio conjuntivo.', analysis_morphologicus_en: 'Conjunctive adverb.', analysis_morphologicus_zh: '連接副詞。', significationes: { es: 'por lo cual', en: 'therefore', zh: '因此' } },
+                        { id_verbi: 'v22_11', terminus: 'καί', analysis_morphologicus: 'Adverbio/Conjunción.', analysis_morphologicus_en: 'Adverb/Conjunction.', analysis_morphologicus_zh: '副詞/連接詞。', significationes: { es: 'también, y', en: 'also, and', zh: '也，和' } },
+                        { id_verbi: 'v22_12', terminus: 'φαμεν', analysis_morphologicus: 'Verbo: 1ª pers. plural presente indicativo activo de φημί.', analysis_morphologicus_en: 'Verb: 1st pers. plural present indicative active of φημί.', analysis_morphologicus_zh: '動詞：第一人稱複數現在時直陳式主動語態，來自 φημί。', significationes: { es: 'decimos, afirmamos', en: 'we say', zh: '我們說' } },
+                        { id_verbi: 'v22_13', terminus: 'αὐτὴν', analysis_morphologicus: 'Pronombre: acusativo femenino singular.', analysis_morphologicus_en: 'Pronoun: accusative feminine singular.', analysis_morphologicus_zh: '代名詞：賓格、陰性、單數。', significationes: { es: 'ella', en: 'it', zh: '它' } },
+                        { id_verbi: 'v22_14', terminus: 'οὐ', analysis_morphologicus: 'Adverbio de negación.', analysis_morphologicus_en: 'Adverb of negation.', analysis_morphologicus_zh: '否定副詞。', significationes: { es: 'no', en: 'not', zh: '不' } },
+                        { id_verbi: 'v22_15', terminus: 'περί', analysis_morphologicus: 'Preposición de acusativo.', analysis_morphologicus_en: 'Preposition (takes accusative).', analysis_morphologicus_zh: '介詞 (搭配賓格)。', significationes: { es: 'en torno a', en: 'about, concerning', zh: '關於' } },
+                        { id_verbi: 'v22_16', terminus: 'τι', analysis_morphologicus: 'Pronombre indefinido: acusativo neutro singular.', analysis_morphologicus_en: 'Indefinite pronoun: accusative neuter singular.', analysis_morphologicus_zh: '不定代名詞：賓格、中性、單數。', significationes: { es: 'algún', en: 'any', zh: '任何' } },
+                        { id_verbi: 'v22_17', terminus: 'γένος', analysis_morphologicus: 'Sustantivo: acusativo neutro singular.', analysis_morphologicus_en: 'Noun: accusative neuter singular.', analysis_morphologicus_zh: '名詞：賓格、中性、單數。', significationes: { es: 'género, clase', en: 'class, kind', zh: '種類' } },
+                        { id_verbi: 'v22_18', terminus: 'ἴδιον', analysis_morphologicus: 'Adjetivo: acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞：賓格、中性、單數。', significationes: { es: 'propio, particular', en: 'one\'s own, particular', zh: '特定的' } },
+                        { id_verbi: 'v22_19', terminus: 'ἀφωρισμένον', analysis_morphologicus: 'Participio: perfecto pasivo, acusativo neutro singular de ἀφορίζω.', analysis_morphologicus_en: 'Participle: perfect passive, accusative neuter singular of ἀφορίζω.', analysis_morphologicus_zh: '分詞：完成時被動語態，賓格、中性、單數，來自 ἀφορίζω。', significationes: { es: 'definido, determinado', en: 'defined, determined', zh: '限定的' } },
+                        { id_verbi: 'v22_20', terminus: 'ἔχειν', analysis_morphologicus: 'Verbo: infinitivo presente activo de ἔχω.', analysis_morphologicus_en: 'Verb: present active infinitive of ἔχω.', analysis_morphologicus_zh: '動詞：現在時主動語態不定式，來自 ἔχω。', significationes: { es: 'tener', en: 'to have', zh: '擁有' } },
+                        { id_verbi: 'v22_21', terminus: 'τεχνικόν.', analysis_morphologicus: 'Adjetivo sustantivado: acusativo neutro singular.', analysis_morphologicus_en: 'Substantivized adjective: accusative neuter singular.', analysis_morphologicus_zh: '形容詞名詞化：賓格、中性、單數。', significationes: { es: 'el arte, lo técnico', en: 'the artistic element', zh: '藝術性' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o23',
+                    textus_graecus: "τῶν δὲ πίστεων αἱ μὲν ἄτεχνοί εἰσιν αἱ δ' ἔντεχνοι.",
+                    translationes: {
+                        es: "<strong>Español</strong>: De las pruebas, unas no son propias del arte y otras sí.",
+                        en: "<strong>English</strong>: Of the means of persuasion, some are non-artistic and some are artistic.",
+                        zh: "<strong>中文（繁體）</strong>: 在證明方式中，有些是非藝術性的，有些則是藝術性的。"
+                    },
+                    verba: [
+                        { id_verbi: 'v23_1', terminus: 'πίστεων', analysis_morphologicus: 'Sustantivo: genitivo femenino plural.', analysis_morphologicus_en: 'Noun: genitive feminine plural.', analysis_morphologicus_zh: '名詞：屬格、陰性、複數。', significationes: { es: 'pruebas', en: 'proofs', zh: '證明' } },
+                        { id_verbi: 'v23_2', terminus: 'αἱ', analysis_morphologicus: 'Artículo: nominativo femenino plural.', analysis_morphologicus_en: 'Article: nominative feminine plural.', analysis_morphologicus_zh: '冠詞：主格、陰性、複數。', significationes: { es: 'las, unas', en: 'the, some', zh: '那些，一些' } },
+                        { id_verbi: 'v23_3', terminus: 'ἄτεχνοί', analysis_morphologicus: 'Adjetivo: nominativo femenino plural.', analysis_morphologicus_en: 'Adjective: nominative feminine plural.', analysis_morphologicus_zh: '形容詞：主格、陰性、複數。', significationes: { es: 'no técnicos, no artísticos', en: 'inartistic, non-technical', zh: '非藝術性的' } },
+                        { id_verbi: 'v23_4', terminus: 'δ\'', analysis_morphologicus: 'Partícula (δὲ).', analysis_morphologicus_en: 'Particle (δὲ).', analysis_morphologicus_zh: '語氣詞 (δὲ)。', significationes: { es: 'y, pero', en: 'and, but', zh: '而' } },
+                        { id_verbi: 'v23_5', terminus: 'ἔντεχνοι.', analysis_morphologicus: 'Adjetivo: nominativo femenino plural.', analysis_morphologicus_en: 'Adjective: nominative feminine plural.', analysis_morphologicus_zh: '形容詞：主格、陰性、複數。', significationes: { es: 'técnicos, artísticos', en: 'artistic, technical', zh: '藝術性的' } }
+                    ]
+                },
+                {
+                    id_orationis: 'o24',
+                    textus_graecus: "ἄτεχνα δὲ λέγω ὅσα μὴ δι' ἡμῶν πεπόρισται ἀλλὰ προϋπῆρχεν, οἷον μάρτυρες βάσανοι συγγραφαὶ καὶ ὅσα τοιαῦτα, ἔντεχνα δὲ ὅσα διὰ τῆς μεθόδου καὶ δι' ἡμῶν κατασκευασθῆναι δυνατόν, ὥστε δεῖ τούτων τοῖς μὲν χρήσασθαι, τὰ δὲ εὑρεῖν.",
+                    translationes: {
+                        es: "<strong>Español</strong>: Llamo no artísticas a cuantas no han sido elaboradas por nosotros, sino que ya existían, como los testigos, las torturas, los contratos y otras de este tipo; y artísticas a cuantas pueden ser preparadas por el método y por nosotros, de modo que de las primeras hay que servirse, y las segundas hay que inventarlas.",
+                        en: "<strong>English</strong>: By non-artistic I mean all those that have not been provided by us but existed beforehand, such as witnesses, tortures, contracts, and the like; and by artistic, all that can be prepared by the method and by us. Consequently, we must use the former, but invent the latter.",
+                        zh: "<strong>中文（繁體）</strong>: 我所說的非藝術性，是指那些並非由我們提供，而是先前就已存在的證明，例如證人、酷刑、契約等等；而藝術性則是指那些可以通過方法和我們的努力來準備的證明。因此，前者我們必須加以利用，而後者則必須加以發明。"
+                    },
+                    verba: [
+                        { id_verbi: 'v24_1', terminus: 'ἄτεχνα', analysis_morphologicus: 'Adjetivo: acusativo neutro plural.', analysis_morphologicus_en: 'Adjective: accusative neuter plural.', analysis_morphologicus_zh: '形容詞：賓格、中性、複數。', significationes: { es: 'no artísticas (cosas)', en: 'non-artistic (things)', zh: '非藝術性的' } },
+                        { id_verbi: 'v24_2', terminus: 'λέγω', analysis_morphologicus: 'Verbo: 1ª pers. sing. presente indicativo activo de λέγω.', analysis_morphologicus_en: 'Verb: 1st pers. sing. present indicative active of λέγω.', analysis_morphologicus_zh: '動詞：第一人稱單數現在時直陳式主動語態，來自 λέγω。', significationes: { es: 'llamo, digo', en: 'I call, I say', zh: '我稱之為' } },
+                        { id_verbi: 'v24_3', terminus: 'ὅσα', analysis_morphologicus: 'Pronombre relativo: nominativo/acusativo neutro plural.', analysis_morphologicus_en: 'Relative pronoun: nominative/accusative neuter plural.', analysis_morphologicus_zh: '關係代名詞：主格/賓格、中性、複數。', significationes: { es: 'cuantas (cosas)', en: 'whatever (things)', zh: '凡是' } },
+                        { id_verbi: 'v24_4', terminus: 'μὴ', analysis_morphologicus: 'Adverbio de negación.', analysis_morphologicus_en: 'Adverb of negation.', analysis_morphologicus_zh: '否定副詞。', significationes: { es: 'no', en: 'not', zh: '不' } },
+                        { id_verbi: 'v24_5', terminus: 'δι\'', analysis_morphologicus: 'Preposición de genitivo (διὰ).', analysis_morphologicus_en: 'Preposition (takes genitive) (διὰ).', analysis_morphologicus_zh: '介詞 (搭配屬格) (διὰ)。', significationes: { es: 'por medio de', en: 'through, by means of', zh: '通過' } },
+                        { id_verbi: 'v24_6', terminus: 'ἡμῶν', analysis_morphologicus: 'Pronombre personal: genitivo plural.', analysis_morphologicus_en: 'Personal pronoun: genitive plural.', analysis_morphologicus_zh: '人稱代名詞：屬格、複數。', significationes: { es: 'nosotros', en: 'us', zh: '我們' } },
+                        { id_verbi: 'v24_7', terminus: 'πεπόρισται', analysis_morphologicus: 'Verbo: 3ª pers. sing. perfecto indicativo medio/pasivo de πορίζω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. perfect indicative middle/passive of πορίζω.', analysis_morphologicus_zh: '動詞：第三人稱單數完成時直陳式中間/被動語態，來自 πορίζω。', significationes: { es: 'ha sido elaborado', en: 'has been provided', zh: '已被提供' } },
+                        { id_verbi: 'v24_8', terminus: 'ἀλλὰ', analysis_morphologicus: 'Conjunción adversativa.', analysis_morphologicus_en: 'Adversative conjunction.', analysis_morphologicus_zh: '反義連接詞。', significationes: { es: 'sino', en: 'but', zh: '而是' } },
+                        { id_verbi: 'v24_9', terminus: 'προϋπῆρχεν,', analysis_morphologicus: 'Verbo: 3ª pers. sing. imperfecto indicativo activo de προϋπάρχω.', analysis_morphologicus_en: 'Verb: 3rd pers. sing. imperfect indicative active of προϋπάρχω.', analysis_morphologicus_zh: '動詞：第三人稱單數未完成時直陳式主動語態，來自 προϋπάρχω。', significationes: { es: 'existía previamente', en: 'existed beforehand', zh: '先前已存在' } },
+                        { id_verbi: 'v24_10', terminus: 'μάρτυρες', analysis_morphologicus: 'Sustantivo: nominativo masculino plural.', analysis_morphologicus_en: 'Noun: nominative masculine plural.', analysis_morphologicus_zh: '名詞：主格、陽性、複數。', significationes: { es: 'testigos', en: 'witnesses', zh: '證人' } },
+                        { id_verbi: 'v24_11', terminus: 'βάσανοι', analysis_morphologicus: 'Sustantivo: nominativo femenino plural.', analysis_morphologicus_en: 'Noun: nominative feminine plural.', analysis_morphologicus_zh: '名詞：主格、陰性、複數。', significationes: { es: 'torturas', en: 'tortures, tests', zh: '酷刑' } },
+                        { id_verbi: 'v24_12', terminus: 'συγγραφαὶ', analysis_morphologicus: 'Sustantivo: nominativo femenino plural.', analysis_morphologicus_en: 'Noun: nominative feminine plural.', analysis_morphologicus_zh: '名詞：主格、陰性、複數。', significationes: { es: 'contratos, documentos', en: 'contracts, written documents', zh: '契約' } },
+                        { id_verbi: 'v24_13', terminus: 'καὶ', analysis_morphologicus: 'Conjunción.', analysis_morphologicus_en: 'Conjunction.', analysis_morphologicus_zh: '連接詞。', significationes: { es: 'y', en: 'and', zh: '和' } },
+                        { id_verbi: 'v24_14', terminus: 'τοιαῦτα,', analysis_morphologicus: 'Adjetivo demostrativo: nominativo/acusativo neutro plural.', analysis_morphologicus_en: 'Demonstrative adjective: nominative/accusative neuter plural.', analysis_morphologicus_zh: '指示形容詞：主格/賓格、中性、複數。', significationes: { es: 'tales cosas', en: 'such things', zh: '這樣的事物' } },
+                        { id_verbi: 'v24_15', terminus: 'ἔντεχνα', analysis_morphologicus: 'Adjetivo: acusativo neutro plural.', analysis_morphologicus_en: 'Adjective: accusative neuter plural.', analysis_morphologicus_zh: '形容詞：賓格、中性、複數。', significationes: { es: 'artísticas (cosas)', en: 'artistic (things)', zh: '藝術性的' } },
+                        { id_verbi: 'v24_16', terminus: 'κατασκευασθῆναι', analysis_morphologicus: 'Verbo: infinitivo aoristo pasivo de κατασκευάζω.', analysis_morphologicus_en: 'Verb: aorist passive infinitive of κατασκευάζω.', analysis_morphologicus_zh: '動詞：不定過去時被動語態不定式，來自 κατασκευάζω。', significationes: { es: 'ser preparado', en: 'to be prepared, to be constructed', zh: '被準備' } },
+                        { id_verbi: 'v24_17', terminus: 'δυνατόν,', analysis_morphologicus: 'Adjetivo: nominativo/acusativo neutro singular.', analysis_morphologicus_en: 'Adjective: nominative/accusative neuter singular.', analysis_morphologicus_zh: '形容詞：主格/賓格、中性、單數。', significationes: { es: 'posible', en: 'possible', zh: '可能的' } },
+                        { id_verbi: 'v24_18', terminus: 'ὥστε', analysis_morphologicus: 'Conjunción consecutiva.', analysis_morphologicus_en: 'Consecutive conjunction.', analysis_morphologicus_zh: '結果連接詞。', significationes: { es: 'de modo que', en: 'so that', zh: '因此' } },
+                        { id_verbi: 'v24_19', terminus: 'δεῖ', analysis_morphologicus: 'Verbo (impersonal): 3ª pers. sing. presente indicativo activo.', analysis_morphologicus_en: 'Verb (impersonal): 3rd pers. sing. present indicative active.', analysis_morphologicus_zh: '無人稱動詞：第三人稱單數現在時直陳式主動語態。', significationes: { es: 'es necesario', en: 'it is necessary', zh: '必須' } },
+                        { id_verbi: 'v24_20', terminus: 'τούτων', analysis_morphologicus: 'Pronombre demostrativo: genitivo neutro plural.', analysis_morphologicus_en: 'Demonstrative pronoun: genitive neuter plural.', analysis_morphologicus_zh: '指示代名詞：屬格、中性、複數。', significationes: { es: 'de estos', en: 'of these', zh: '這些的' } },
+                        { id_verbi: 'v24_21', terminus: 'τοῖς', analysis_morphologicus: 'Artículo: dativo plural.', analysis_morphologicus_en: 'Article: dative plural.', analysis_morphologicus_zh: '冠詞：與格、複數。', significationes: { es: 'los, unos', en: 'the, some', zh: '那些，一些' } },
+                        { id_verbi: 'v24_22', terminus: 'μὲν', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: '(indica contraste)', en: '(indicates contrast)', zh: '(表示對比)' } },
+                        { id_verbi: 'v24_23', terminus: 'χρήσασθαι,', analysis_morphologicus: 'Verbo: infinitivo aoristo medio de χράομαι.', analysis_morphologicus_en: 'Verb: aorist middle infinitive of χράομαι.', analysis_morphologicus_zh: '動詞：不定過去時中間語態不定式，來自 χράομαι。', significationes: { es: 'usar, servirse de', en: 'to use', zh: '使用' } },
+                        { id_verbi: 'v24_24', terminus: 'τὰ', analysis_morphologicus: 'Artículo: acusativo neutro plural.', analysis_morphologicus_en: 'Article: accusative neuter plural.', analysis_morphologicus_zh: '冠詞：賓格、中性、複數。', significationes: { es: 'las (otras cosas)', en: 'the (other things)', zh: '那些' } },
+                        { id_verbi: 'v24_25', terminus: 'δὲ', analysis_morphologicus: 'Partícula.', analysis_morphologicus_en: 'Particle.', analysis_morphologicus_zh: '語氣詞。', significationes: { es: 'y, pero', en: 'and, but', zh: '而' } },
+                        { id_verbi: 'v24_26', terminus: 'εὑρεῖν.', analysis_morphologicus: 'Verbo: infinitivo aoristo activo de εὑρίσκω.', analysis_morphologicus_en: 'Verb: aorist active infinitive of εὑρίσκω.', analysis_morphologicus_zh: '動詞：不定過去時主動語態不定式，來自 εὑρίσκω。', significationes: { es: 'inventar, encontrar', en: 'to find, to invent', zh: '發明' } }
+                    ]
+                }
+            ]
+        };
+
+        const mainTitle = document.getElementById('main-title');
+        const paragrafusContentus = document.getElementById('paragrafus-contentus');
+        const marginaliaContentus = document.getElementById('marginalia-contentus');
+        const languageSwitcher = document.getElementById('language-switcher');
+        const subtitle = document.getElementById('subtitle');
+        const footerText = document.getElementById('footer-text');
+
+        let idiomaActivo = 'es';
+        let activumVerbum = null;
+        let activaOratio = null;
+
+        const langConfig = {
+            en: {
+                analysisTitle: 'Morphological Analysis',
+                translationTitle: 'Sentence Translation',
+                selectWordText: 'Select a word to see its analysis.',
+                meaningLabel: 'Meaning',
+                footerTextContent: '<i>Click a word to see its analysis and the sentence translation.</i>',
+                analysisKey: 'analysis_morphologicus_en',
+                significationKey: 'en',
+                translationKey: 'en'
+            },
+            es: {
+                analysisTitle: 'Análisis Morfológico',
+                translationTitle: 'Traducción de la Frase',
+                selectWordText: 'Seleccione una palabra para ver su análisis.',
+                meaningLabel: 'Significado',
+                footerTextContent: '<i>Haz clic en una palabra para ver su análisis y la traducción de la frase.</i>',
+                analysisKey: 'analysis_morphologicus',
+                significationKey: 'es',
+                translationKey: 'es'
+            },
+            zh: {
+                analysisTitle: '詞法分析',
+                translationTitle: '句子翻譯',
+                selectWordText: '請選取一個單字以查看其分析。',
+                meaningLabel: '意義',
+                footerTextContent: '<i>點擊一個單字以查看其分析及句子翻譯。</i>',
+                analysisKey: 'analysis_morphologicus_zh',
+                significationKey: 'zh',
+                translationKey: 'zh'
+            }
+        };
+
+        function initialRender() {
+            mainTitle.textContent = titulus_graecus;
+            idiomaActivo = document.querySelector('.lang-btn.active-lang').dataset.lang || 'es';
+            subtitle.textContent = titulus_latinus[idiomaActivo];
+            reddeParagrafum();
+            actualizaMarginalia();
+        }
+
+        function reddeParagrafum() {
+            let fullText = paragrafus.orationes.map(o => o.textus_graecus).join(' ');
+            let allVerba = paragrafus.orationes.flatMap(o => o.verba.map(v => ({...v, oratioId: o.id_orationis})));
+
+            allVerba.sort((a,b) => b.terminus.replace(/[.,·;:]/g, '').length - a.terminus.replace(/[.,·;:]/g, '').length);
+
+            allVerba.forEach(verbum => {
+                const cleanTerminus = verbum.terminus.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+                const regex = new RegExp(`(${cleanTerminus})(?![^<]*?>|[^<>]*?<\\/)`, 'g');
+                const replacement = `<span class="verbum" data-verbum-id="${verbum.id_verbi}" data-oratio-id="${verbum.oratioId}">$1</span>`;
+                fullText = fullText.replace(regex, replacement);
+            });
+
+            paragrafusContentus.innerHTML = fullText;
+        }
+        
+        function actualizaMarginalia() {
+            let htmlContentus = '';
+            const config = langConfig[idiomaActivo];
+
+            subtitle.textContent = titulus_latinus[idiomaActivo];
+            footerText.innerHTML = config.footerTextContent;
+
+            htmlContentus += `<section id="analysis-morphologicus-section" class="mb-6"><h3 class="text-xl font-semibold text-gray-800 mb-4">${config.analysisTitle}</h3>`;
+            
+            if (activumVerbum) {
+                const analysisText = activumVerbum[config.analysisKey] || activumVerbum.analysis_morphologicus;
+                const meaningText = activumVerbum.significationes[config.significationKey];
+                
+                htmlContentus += `
+                        <h4 class="text-2xl textum-classicum text-gray-800 mb-4">${activumVerbum.terminus}</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-gray-700 mt-1">${analysisText}</p>
+                                <p class="text-gray-700 mt-1"><strong>${config.meaningLabel}:</strong> ${meaningText}</p>
+                            </div>
+                        </div>`;
+            } else {
+                htmlContentus += `<div class="p-4 bg-stone-200 rounded-md text-gray-600"><p>${config.selectWordText}</p></div>`;
+            }
+            htmlContentus += `</section>`;
+
+            if (activaOratio) {
+                const translationText = activaOratio.translationes[config.translationKey];
+                
+                htmlContentus += `
+                        <hr class="border-stone-300 my-6">
+                        <section id="analysis-orationis-section">
+                            <h3 class="text-xl font-semibold text-gray-800 mb-4">${config.translationTitle}</h3>
+                            <div class="space-y-3">
+                                <p class="text-gray-800 textum-classicum bg-stone-200 p-3 rounded-md">${activaOratio.textus_graecus}</p>
+                                <div class="text-gray-700 mt-2">${translationText}</div>
+                            </div>
+                        </section>`;
+            }
+            
+            marginaliaContentus.innerHTML = htmlContentus;
+        }
+
+        paragrafusContentus.addEventListener('click', (e) => {
+            const verbumTarget = e.target.closest('.verbum');
+            if (!verbumTarget) {
+                if (!e.target.closest('#marginalia-sinistra')) {
+                    document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+                    activumVerbum = null;
+                    activaOratio = null;
+                    actualizaMarginalia();
+                }
+                return;
+            }
+
+            const isAlreadyActive = verbumTarget.classList.contains('activus');
+            document.querySelectorAll('.activus').forEach(el => el.classList.remove('activus'));
+            if (isAlreadyActive) {
+                activumVerbum = null;
+                activaOratio = null;
+                actualizaMarginalia();
+                return;
+            }
+
+            const verbumId = verbumTarget.dataset.verbumId;
+            const oratioId = verbumTarget.dataset.oratioId;
+            activaOratio = paragrafus.orationes.find(o => o.id_orationis === oratioId);
+            if (activaOratio) {
+                activumVerbum = activaOratio.verba.find(v => v.id_verbi === verbumId);
+            }
+            verbumTarget.classList.add('activus');
+            actualizaMarginalia();
+        });
+
+        languageSwitcher.addEventListener('click', (e) => {
+            const targetBtn = e.target.closest('.lang-btn');
+            if (!targetBtn) return;
+            
+            const newLang = targetBtn.dataset.lang;
+            if (newLang === idiomaActivo) return;
+            
+            idiomaActivo = newLang;
+            
+            languageSwitcher.querySelector('.active-lang').classList.remove('active-lang');
+            targetBtn.classList.add('active-lang');
+            
+            actualizaMarginalia();
+        });
+
+        initialRender();
+    });
+    </script>
+</body>
+</html>
